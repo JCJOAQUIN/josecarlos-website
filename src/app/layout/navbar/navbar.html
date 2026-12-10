@@ -1,0 +1,92 @@
+<nav class="fixed top-0 z-50 border-b border-nova-border bg-nova-surface transition-colors w-full">
+  <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-2">
+
+    <!-- Brand -->
+    <a
+      routerLink="/"
+      (click)="closeMenu()"
+      class="font-heading text-2xl font-extrabold text-nova-primary"
+    >
+      <img src="assets/img/Logo_Dark.png" alt="Logo" class="h-10 w-auto dark:hidden">
+      <img src="assets/img/Logo_Light.png" alt="Logo" class="h-10 w-auto hidden dark:block">
+    </a>
+
+    <!-- Desktop navigation -->
+    <div class="hidden items-center gap-8 md:flex">
+      <a routerLink="/" routerLinkActive="text-nova-secondary font-semibold" [routerLinkActiveOptions]="{ exact: true }" class="font-medium text-nova-text transition-colors hover:text-nova-primary">Inicio</a>
+      <a routerLink="/portfolio" routerLinkActive="text-nova-secondary font-semibold" class="font-medium text-nova-text transition-colors hover:text-nova-primary">Portfolio</a>
+      <a routerLink="/services" routerLinkActive="text-nova-secondary font-semibold" class="font-medium text-nova-text transition-colors hover:text-nova-primary">Services</a>
+      <a routerLink="/about" routerLinkActive="text-nova-secondary font-semibold" class="font-medium text-nova-text transition-colors hover:text-nova-primary">About</a>
+      <a routerLink="/blog" routerLinkActive="text-nova-secondary font-semibold" class="font-medium text-nova-text transition-colors hover:text-nova-primary">Blog</a>
+      <a routerLink="/resume" routerLinkActive="text-nova-secondary font-semibold" class="font-medium text-nova-text transition-colors hover:text-nova-primary">Resume</a>
+    </div>
+
+    <!-- Acciones Derecha (Theme Toggle + CTA + Mobile Trigger) -->
+    <div class="flex items-center gap-3">
+      <!-- Theme Toggle Button -->
+      <button
+        type="button"
+        (click)="themeService.toggleTheme()"
+        [attr.aria-label]="themeService.isDark() ? 'Cambiar a tema claro' : 'Cambiar a tema oscuro'"
+        class="inline-flex items-center justify-center rounded-lg p-2 text-nova-text transition-colors hover:bg-nova-card hover:text-nova-primary focus:outline-none focus:ring-2 focus:ring-nova-secondary"
+      >
+        @if (themeService.isDark()) {
+          <!-- Icono Sol (Light Mode) -->
+          <svg class="h-5 w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" />
+          </svg>
+        } @else {
+          <!-- Icono Luna (Dark Mode) -->
+          <svg class="h-5 w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" />
+          </svg>
+        }
+      </button>
+
+      <!-- Desktop CTA Button -->
+      <a
+        routerLink="/contact"
+        class="hidden md:inline-flex items-center justify-center px-4 py-2 text-sm font-medium text-white bg-nova-primary hover:bg-nova-primary-hover rounded-(--radius-nova-btn) transition-colors shadow-sm"
+      >
+        Contact
+      </a>
+
+      <!-- Mobile menu button -->
+      <button
+        type="button"
+        class="inline-flex items-center justify-center rounded-lg p-2 text-nova-primary transition-colors hover:bg-nova-card focus:outline-none focus:ring-2 focus:ring-nova-secondary md:hidden"
+        (click)="toggleMenu()"
+        [attr.aria-expanded]="isMenuOpen()"
+        aria-controls="mobile-menu"
+        aria-label="Alternar menú de navegación"
+      >
+        @if (isMenuOpen()) {
+          <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+          </svg>
+        } @else {
+          <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        }
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile navigation -->
+  @if (isMenuOpen()) {
+    <div id="mobile-menu" class="border-t border-nova-border bg-nova-surface px-6 py-4 md:hidden space-y-2">
+      <a routerLink="/" routerLinkActive="text-nova-secondary font-semibold" [routerLinkActiveOptions]="{ exact: true }" (click)="closeMenu()" class="block py-2 font-medium text-nova-text transition-colors hover:text-nova-primary">Inicio</a>
+      <a routerLink="/portfolio" routerLinkActive="text-nova-secondary font-semibold" (click)="closeMenu()" class="block py-2 font-medium text-nova-text transition-colors hover:text-nova-primary">Portfolio</a>
+      <a routerLink="/services" routerLinkActive="text-nova-secondary font-semibold" (click)="closeMenu()" class="block py-2 font-medium text-nova-text transition-colors hover:text-nova-primary">Services</a>
+      <a routerLink="/about" routerLinkActive="text-nova-secondary font-semibold" (click)="closeMenu()" class="block py-2 font-medium text-nova-text transition-colors hover:text-nova-primary">About</a>
+      <a routerLink="/blog" routerLinkActive="text-nova-secondary font-semibold" (click)="closeMenu()" class="block py-2 font-medium text-nova-text transition-colors hover:text-nova-primary">Blog</a>
+      <a routerLink="/resume" routerLinkActive="text-nova-secondary font-semibold" (click)="closeMenu()" class="block py-2 font-medium text-nova-text transition-colors hover:text-nova-primary">Resume</a>
+      <div class="pt-2">
+        <a routerLink="/contact" (click)="closeMenu()" class="block text-center w-full px-4 py-2.5 text-sm font-medium text-white bg-nova-primary hover:bg-nova-primary-hover rounded-(--radius-nova-btn) transition-colors">
+          Contact
+        </a>
+      </div>
+    </div>
+  }
+</nav>

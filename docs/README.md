@@ -1,486 +1,283 @@
-\# 📚 Project NOVA Documentation
+# 📚 Project NOVA Documentation
 
+---
 
-
-\---
-
-
-
-\# 📄 Document Information
-
-
+# 📄 Document Information
 
 | Property | Value |
-
 |----------|-------|
+| **Project** | Project NOVA |
+| **Project ID** | BBT-NOVA-001 |
+| **Document Code** | DOC-INDEX |
+| **Document** | Documentation Index |
+| **Version** | 1.1 |
+| **Status** | Active |
+| **Author** | José Carlos |
+| **Company** | BridgeByte Technologies |
+| **Framework** | BridgeByte Engineering Framework (BBEF) |
+| **Created** | July 2026 |
+| **Last Updated** | December 9, 2026 |
 
-| \*\*Project\*\* | Project NOVA |
+---
 
-| \*\*Project ID\*\* | BBT-NOVA-001 |
+# 📖 Overview
 
-| \*\*Document\*\* | Documentation Index |
-
-| \*\*Version\*\* | 1.0 |
-
-| \*\*Status\*\* | Active |
-
-| \*\*Author\*\* | José Carlos |
-
-| \*\*Company\*\* | BridgeByte Technologies |
-
-| \*\*Created\*\* | July 2026 |
-
-| \*\*Last Updated\*\* | July 2026 |
-
-
-
-\---
-
-
-
-\# 📖 Overview
-
-
-
-Welcome to the official documentation for \*\*Project NOVA\*\*.
-
-
+Welcome to the official documentation for **Project NOVA**.
 
 This directory contains all technical, functional, architectural, branding, and project management documentation related to the development of Project NOVA.
 
-
-
-The documentation follows a \*\*Documentation First\*\* philosophy, where every important decision, architecture change, sprint, and feature is documented before or during implementation.
-
-
+The documentation follows a **Documentation First** philosophy, where every important decision, architecture change, sprint, and feature is documented before or during implementation.
 
 The objective is to maintain a single source of truth throughout the entire software development lifecycle.
 
+---
 
+# 🎯 Documentation Objectives
 
-\---
+- Centralize all project documentation.
+- Maintain project traceability.
+- Document architectural decisions.
+- Track product evolution.
+- Support future maintenance.
+- Facilitate onboarding for collaborators.
+- Establish a reusable documentation methodology for future BridgeByte Technologies projects.
 
+---
 
+# 📂 Documentation Structure
 
-\# 🎯 Documentation Objectives
-
-
-
-\- Centralize all project documentation.
-
-\- Maintain project traceability.
-
-\- Document architectural decisions.
-
-\- Track product evolution.
-
-\- Support future maintenance.
-
-\- Facilitate onboarding for collaborators.
-
-\- Establish a reusable documentation methodology for future BridgeByte Technologies projects.
-
-
-
-\---
-
-
-
-\# 📂 Documentation Structure
-
-
-
-\## 📁 00-governance
-
-
+## 📁 00-governance (`Active`)
 
 Project governance and management documents.
 
+### Documents
 
+- `GOV-001` Project Charter
+- `GOV-002` Master Document
+- `GOV-003` Decision Log (ADR) *(Planned)*
+- `GOV-004` Glossary *(Planned)*
 
-\### Documents
+---
 
-
-
-\- Project Charter
-
-\- Master Document
-
-\- Decision Log (ADR)
-
-\- Glossary
-
-
-
-\---
-
-
-
-\## 📁 01-product
-
-
+## 📁 01-product (`Active`)
 
 Product planning documentation.
 
+### Documents
 
+- `PRD-001` Product Vision
+- `PRD-002` Product Roadmap
+- `PRD-003` Product Backlog
+- `PRD-004` Release Plan
 
-\### Documents
+---
 
-
-
-\- Product Vision
-
-\- Product Roadmap
-
-\- Product Backlog
-
-\- User Personas
-
-
-
-\---
-
-
-
-\## 📁 02-sprints
-
-
+## 📁 02-sprints (`Active`)
 
 Sprint planning and execution.
 
+### Documents
 
+- `SPR-001` Sprint 01 *(Completed)*
+- `SPR-002` Sprint 02 *(Planned)*
+- Sprint Retrospectives *(Tracked within Sprint documents)*
 
-\### Documents
+---
 
-
-
-\- Sprint 01
-
-\- Sprint Template
-
-\- Sprint Retrospectives
-
-
-
-\---
-
-
-
-\## 📁 03-brand
-
-
+## 📁 03-brand (`Active`)
 
 Brand identity documentation.
 
+### Documents
 
+- `BRAND-001` Visual Identity (`visual-identity.md`)
+- Brand Book *(Planned)*
+- Logo Guidelines *(Planned)*
 
-\### Documents
+---
 
-
-
-\- Brand Book
-
-\- Logo Guidelines
-
-\- Color Palette
-
-\- Typography
-
-\- Visual Identity
-
-
-
-\---
-
-
-
-\## 📁 04-architecture
-
-
+## 📁 04-architecture (`Planned`)
 
 Software architecture documentation.
 
+### Planned Documents
 
+- Architecture Overview
+- Folder Structure
+- Feature Architecture
+- ADRs (Static Site Generation, Tailwind CSS v4, Theme System)
+- Technology Stack
 
-\### Documents
+---
 
-
-
-\- Architecture Overview
-
-\- Folder Structure
-
-\- Feature Architecture
-
-\- ADRs
-
-\- Technology Stack
-
-
-
-\---
-
-
-
-\## 📁 05-design-system
-
-
+## 📁 05-design-system (`Planned`)
 
 Design System documentation.
 
+### Planned Documents
 
+- UI Components
+- Design Tokens
+- Responsive Guidelines
+- Icons
+- Accessibility
 
-\### Documents
+---
 
+## 📁 06-development (`Planned`)
 
+Development standards and project-specific guides.
 
-\- UI Components
+### Planned Documents
 
-\- Design Tokens
+- Local Setup & Build Guide
+- Git Workflow & Branching Application
+- Best Practices
 
-\- Responsive Guidelines
+---
 
-\- Icons
-
-\- Accessibility
-
-
-
-\---
-
-
-
-\## 📁 06-development
-
-
-
-Development standards.
-
-
-
-\### Documents
-
-
-
-\- Coding Standards
-
-\- Git Workflow
-
-\- Branch Strategy
-
-\- Commit Convention
-
-\- Best Practices
-
-
-
-\---
-
-
-
-\## 📁 07-seo
-
-
+## 📁 07-seo (`Planned`)
 
 SEO documentation.
 
+### Planned Documents
 
+- Metadata Strategy
+- Structured Data
+- Sitemap
+- Robots
+- Performance
 
-\### Documents
+---
 
-
-
-\- Metadata Strategy
-
-\- Structured Data
-
-\- Sitemap
-
-\- Robots
-
-\- Performance
-
-
-
-\---
-
-
-
-\## 📁 08-marketing
-
-
+## 📁 08-marketing (`Planned`)
 
 Marketing documentation.
 
+### Planned Documents
 
+- Launch Strategy
+- Content Plan
+- Social Media
+- Personal Branding
 
-\### Documents
+---
 
-
-
-\- Launch Strategy
-
-\- Content Plan
-
-\- Social Media
-
-\- Personal Branding
-
-
-
-\---
-
-
-
-\## 📁 09-assets
-
-
+## 📁 09-assets (`Planned`)
 
 Project assets.
 
+### Planned Resources
 
+- Images
+- Logos
+- Wireframes
+- Diagrams
+- Mockups
+- Presentations
 
-\### Resources
+---
 
+## 📁 10-standards (`Active`)
 
+BridgeByte Engineering Framework (BBEF) standards.
 
-\- Images
+### Documents
 
-\- Logos
+- `STD-001` Documentation Standard
+- `STD-002` Repository Standard
+- `STD-003` Markdown Style Guide
+- `STD-004` Git Standard
+- `STD-005` Branching Standard
+- `STD-006` Versioning Standard
+- `STD-007` Coding Standard
 
-\- Wireframes
+---
 
-\- Diagrams
+## 📁 11-template (`Active`)
 
-\- Mockups
+Standardized BBEF documentation templates (`TMP-001` to `TMP-008`).
 
-\- Presentations
+### Documents
 
+- `README.md` Template Library Index
+- `TMP-001` Document Template
+- `TMP-002` Sprint Template
+- `TMP-003` User Story Template
+- `TMP-004` Feature Template
+- `TMP-005` Meeting Notes Template
+- `TMP-006` Retrospective Template
+- `TMP-007` Decision Record Template
+- `TMP-008` Release Template
 
+---
 
-\---
+# 📚 Documentation Standards
 
+Every document within this repository follows the same standards defined in `10-standards/`.
 
+## General Principles
 
-\# 📚 Documentation Standards
+- Documentation First
+- Single Source of Truth
+- Version Controlled
+- Maintainable
+- Professional
+- Reusable
+- Traceable
 
+---
 
-
-Every document within this repository follows the same standards.
-
-
-
-\## General Principles
-
-
-
-\- Documentation First
-
-\- Single Source of Truth
-
-\- Version Controlled
-
-\- Maintainable
-
-\- Professional
-
-\- Reusable
-
-\- Traceable
-
-
-
-\---
-
-
-
-\# 📑 Document Template
-
-
+# 📑 Document Template
 
 Every official document should include:
 
+- Document Information
+- Purpose
+- Scope
+- Main Content
+- Related Documents
+- Revision History
 
+---
 
-\- Document Information
+# 🛣️ Documentation Roadmap
 
-\- Purpose
+### Current Phase
 
-\- Scope
+**Release v0.3.0-alpha – Home Experience (Completed) / Preparing v0.4.0-alpha – About Experience**
 
-\- Content
+### Current Status
 
-\- Revision History (when applicable)
+🟢 Core Documentation Aligned
 
+### Next Documents
 
+- `04-architecture/ARC-001-architecture-overview.md`
+- `04-architecture/ADR-001-use-angular-ssg.md`
+- `05-design-system/DS-001-design-tokens.md`
+- `02-sprints/SPR-002-sprint-02.md`
 
-\---
+---
 
-
-
-\# 🛣️ Documentation Roadmap
-
-
-
-Current Phase
-
-
-
-\*\*Sprint 1 – Project Foundation\*\*
-
-
-
-Current Status
-
-
-
-🟡 Documentation in Progress
-
-
-
-Next Documents
-
-
-
-\- Project Charter
-
-\- Master Document
-
-\- Product Vision
-
-\- Product Roadmap
-
-\- Sprint 01
-
-
-
-\---
-
-
-
-\# 📌 Notes
-
-
+# 📌 Notes
 
 Project NOVA documentation is considered a living asset.
 
-
-
 Every significant decision, architectural change, feature implementation, or project milestone should be documented to ensure long-term maintainability and knowledge transfer.
 
+---
 
+# 🌟 Documentation Vision
 
-\---
+> *"Good software is built with code.*  
+> *Great software is built with code and documentation."*
 
+---
 
+# 📋 Revision History
 
-\# 🌟 Documentation Vision
-
-
-
-> \*"Good software is built with code.\*
-
-
-
-> \*Great software is built with code and documentation."\*
-
+| Version | Date | Description | Author |
+|---------|------|-------------|--------|
+| 1.0 | July 2026 | Initial Documentation Index created. | José Carlos |
+| 1.1 | December 9, 2026 | Updated index with actual folder statuses (`Active` vs `Planned`), document codes (`STD-001`–`STD-007`, `TMP-001`–`TMP-008`, `BRAND-001`), current project phase, and Revision History. | José Carlos |

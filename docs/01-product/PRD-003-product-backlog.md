@@ -1,690 +1,487 @@
-\# 📋 Product Backlog
+# 📋 Product Backlog
 
+---
 
-
-\---
-
-
-
-\# 📄 Document Information
-
-
+# 📄 Document Information
 
 | Property | Value |
-
 |----------|-------|
+| **Project** | Project NOVA |
+| **Project ID** | BBT-NOVA-001 |
+| **Document Code** | PRD-003 |
+| **Document** | Product Backlog |
+| **Version** | 1.3 |
+| **Status** | Active |
+| **Author** | José Carlos |
+| **Company** | BridgeByte Technologies |
+| **Framework** | BridgeByte Engineering Framework (BBEF) |
+| **Related Documents** | PRD-001 Product Vision, PRD-002 Product Roadmap, SPR-001 Sprint 01 |
+| **Created** | July 2026 |
+| **Last Updated** | December 10, 2026 |
 
-| \*\*Project\*\* | Project NOVA |
+---
 
-| \*\*Project ID\*\* | BBT-NOVA-001 |
-
-| \*\*Document Code\*\* | PRD-003 |
-
-| \*\*Document\*\* | Product Backlog |
-
-| \*\*Version\*\* | 1.0 |
-
-| \*\*Status\*\* | Active |
-
-| \*\*Author\*\* | José Carlos |
-
-| \*\*Company\*\* | BridgeByte Technologies |
-
-| \*\*Framework\*\* | BridgeByte Engineering Framework (BBEF) |
-
-| \*\*Related Documents\*\* | PRD-001 Product Vision, PRD-002 Product Roadmap, SPR-001 Sprint 01 |
-
-| \*\*Created\*\* | July 2026 |
-
-| \*\*Last Updated\*\* | July 2026 |
-
-
-
-\---
-
-
-
-\# 📖 Purpose
-
-
+# 📖 Purpose
 
 The Product Backlog is the prioritized list of product work for Project NOVA.
 
-
-
 It organizes the project into Epics, Features, User Stories, Acceptance Criteria, Technical Tasks, and Definition of Done, serving as the primary source for Sprint Planning and product development.
 
+The Product Backlog is maintained throughout the product lifecycle. Items may be refined, reprioritized, added, or removed as the project evolves.
 
+---
 
-\---
-
-
-
-\# 📚 Backlog Hierarchy
-
-
+# 📚 Backlog Hierarchy
 
 Project
 
-
-
 ↓
-
-
 
 Epic
 
-
-
 ↓
-
-
 
 Feature
 
-
-
 ↓
-
-
 
 User Story
 
-
-
 ↓
-
-
 
 Acceptance Criteria
 
-
-
 ↓
-
-
 
 Technical Tasks
 
-
-
 ↓
-
-
 
 Definition of Done
 
+---
 
-
-\---
-
-
-
-\# 🏗️ Epic Overview
-
-
+# 🏗️ Epic Overview
 
 | Epic ID | Epic | Release | Status |
-
 |----------|------|----------|--------|
-
-| EP-001 | Project Foundation | v0.1.0-alpha | 🔄 In Progress |
-
-| EP-002 | Platform Foundation | v0.2.0-alpha | ⏳ Planned |
-
-| EP-003 | Home Experience | v0.3.0-alpha | ⏳ Planned |
-
+| EP-001 | Project Foundation | v0.1.0-alpha | ✅ Completed |
+| EP-002 | Platform Foundation | v0.2.0-alpha | ✅ Completed |
+| EP-003 | Home Experience | v0.3.0-alpha | ✅ Completed |
 | EP-004 | About | v0.4.0-alpha | ⏳ Planned |
-
 | EP-005 | Portfolio | v0.5.0-beta | ⏳ Planned |
-
 | EP-006 | Technical Blog | v0.6.0-beta | ⏳ Planned |
-
 | EP-007 | Services | v0.7.0-beta | ⏳ Planned |
-
 | EP-008 | Resume | v0.8.0-beta | ⏳ Planned |
-
 | EP-009 | Contact | v0.9.0-rc | ⏳ Planned |
-
 | EP-010 | Production Release | v1.0.0 | ⏳ Planned |
 
+**Status Note:** EP-001, EP-002, and EP-003 have been completed, establishing the repository governance, static site generation (SSG) platform foundation, NOVA design system, global layout, and initial Home Experience.
 
+---
 
-\---
+# 🚀 EP-001 Project Foundation
 
+## Feature: Repository Foundation
 
+### User Story
 
-\# 🚀 EP-001 Project Foundation
-
-
-
-\## Feature: Repository Foundation
-
-
-
-\### User Story
-
-
-
-\*\*As a developer\*\*
-
-
+**As a developer**
 
 I want a professional repository structure
 
-
-
 So that the project is scalable and maintainable.
 
+### Acceptance Criteria
 
+- [x] Repository created.
+- [x] README completed.
+- [x] LICENSE included.
+- [x] Documentation structure created.
+- [x] Standards folder created.
 
-\### Acceptance Criteria
+### Technical Tasks
 
+- [x] Create repository.
+- [x] Configure Git.
+- [x] Configure documentation.
+- [x] Configure folder structure.
 
+### Definition of Done
 
-\- Repository created.
+- [x] Repository published.
+- [x] Documentation reviewed.
+- [x] Structure approved.
 
-\- README completed.
+---
 
-\- LICENSE included.
+## Feature: Documentation
 
-\- Documentation structure created.
+### User Story
 
-\- Standards folder created.
-
-
-
-\### Technical Tasks
-
-
-
-\- Create repository.
-
-\- Configure Git.
-
-\- Configure documentation.
-
-\- Configure folder structure.
-
-
-
-\### Definition of Done
-
-
-
-\- Repository published.
-
-\- Documentation reviewed.
-
-\- Structure approved.
-
-
-
-\---
-
-
-
-\## Feature: Documentation
-
-
-
-\### User Story
-
-
-
-\*\*As a developer\*\*
-
-
+**As a developer**
 
 I want standardized documentation
 
-
-
 So that every project follows the same engineering practices.
 
+### Acceptance Criteria
 
+- [x] Documentation Index created.
+- [x] Project Charter completed.
+- [x] Master Document completed.
+- [x] Product Vision completed.
+- [x] Product Roadmap completed.
+- [x] Product Backlog completed.
 
-\### Acceptance Criteria
+### Technical Tasks
 
+- [x] Write documentation.
+- [x] Review formatting.
+- [x] Validate cross references.
 
+### Definition of Done
 
-\- Documentation Index created.
+- [x] Documentation versioned.
+- [x] Markdown validated.
+- [x] Internal links verified.
 
-\- Project Charter completed.
+---
 
-\- Master Document completed.
+## Feature: Engineering Standards
 
-\- Product Vision completed.
+### User Story
 
-\- Product Roadmap completed.
-
-\- Product Backlog completed.
-
-
-
-\### Technical Tasks
-
-
-
-\- Write documentation.
-
-\- Review formatting.
-
-\- Validate cross references.
-
-
-
-\### Definition of Done
-
-
-
-\- Documentation versioned.
-
-\- Markdown validated.
-
-\- Internal links verified.
-
-
-
-\---
-
-
-
-\## Feature: Engineering Standards
-
-
-
-\### User Story
-
-
-
-\*\*As a development team\*\*
-
-
+**As a development team**
 
 We want engineering standards
 
-
-
 So that all projects follow consistent practices.
 
+### Acceptance Criteria
 
+- [x] Documentation Standard.
+- [x] Repository Standard.
+- [x] Markdown Style Guide.
+- [x] Git Standard.
+- [x] Branching Standard.
+- [x] Versioning Standard.
+- [x] Coding Standard.
 
-\### Acceptance Criteria
+### Technical Tasks
 
+- [x] Create STD documents.
+- [x] Review standards.
+- [x] Reference standards from Master Document.
 
+### Definition of Done
 
-\- Documentation Standard.
+- [x] Standards approved.
+- [x] References updated.
 
-\- Repository Standard.
+---
 
-\- Markdown Style Guide.
+# 🎨 EP-002 Platform Foundation
 
-\- Git Standard.
+**Status:** Completed
 
-\- Branching Standard.
+**Target Release:** v0.2.0-alpha
 
-\- Versioning Standard.
+## Feature Overview
 
-\- Coding Standard.
+The objective of this Epic is to establish the technical platform required for Project NOVA, including Angular Static Site Generation (SSG), UI dependencies, application architecture, routing, layout, and the initial NOVA design system.
 
+### FE-001 Angular Workspace
 
+| ID | User Story | Priority | Status |
+|----|------------|----------|--------|
+| US-001 | Create Angular SSG project | 🔴 High | ✅ Completed |
+| US-002 | Configure Git repository | 🔴 High | ✅ Completed |
+| US-003 | Configure .gitignore | 🔴 High | ✅ Completed |
 
-\### Technical Tasks
+### FE-002 UI Foundation
 
+| ID | User Story | Priority | Status |
+|----|------------|----------|--------|
+| US-004 | Install Tailwind CSS v4 | 🔴 High | ✅ Completed |
+| US-005 | Install Flowbite | 🔴 High | ✅ Completed |
+| US-006 | Configure Theme & Theme Service | 🟡 Medium | ✅ Completed |
 
+### FE-003 Application Layout
 
-\- Create STD documents.
+| ID | User Story | Priority | Status |
+|----|------------|----------|--------|
+| US-007 | Create Main Layout | 🔴 High | ✅ Completed |
+| US-008 | Build Navigation Bar | 🔴 High | ✅ Completed |
+| US-009 | Build Footer | 🔴 High | ✅ Completed |
 
-\- Review standards.
+### FE-004 Routing
 
-\- Reference standards from Master Document.
+| ID | User Story | Priority | Status |
+|----|------------|----------|--------|
+| US-010 | Configure Angular Routing | 🔴 High | ✅ Completed |
 
+**Configured Routes:**
 
+- `/`
+- `/about`
+- `/portfolio`
+- `/services`
+- `/blog`
+- `/resume`
+- `/contact`
+- `/**` (Not Found fallback)
 
-\### Definition of Done
+### FE-005 Project Architecture
 
+| ID | User Story | Priority | Status |
+|----|------------|----------|--------|
+| US-011 | Create Core structure | 🔴 High | ✅ Completed |
+| US-012 | Create Shared structure | 🔴 High | ✅ Completed |
+| US-013 | Organize application folders | 🔴 High | ✅ Completed |
 
+### FE-006 Design System
 
-\- Standards approved.
+| ID | User Story | Priority | Status |
+|----|------------|----------|--------|
+| US-014 | Configure Typography (`Manrope` & `Inter`) | 🟡 Medium | ✅ Completed |
+| US-015 | Configure Color Palette (`#101D33` / `#7BADE8` & semantic tokens) | 🟡 Medium | ✅ Completed |
+| US-016 | Configure Spacing Scale & Surfaces | 🟡 Medium | ✅ Completed |
+| US-017 | Configure Icons | 🟡 Medium | ✅ Completed |
 
-\- References updated.
+### Technical Notes
 
+- Angular 21 is used as the application framework with Static Site Generation (SSG) and route prerendering.
+- Tailwind CSS v4 is installed and configured via `@theme` design tokens.
+- Flowbite is installed and integrated with static prerendering compatibility.
+- Custom theme service supports light and dark modes seamlessly.
+- The application follows a feature-oriented architecture.
+- The application uses standalone Angular components.
 
+### Definition of Done
 
-\---
+- [x] Angular SSG compiles and prerenders successfully.
+- [x] Tailwind CSS v4 is configured.
+- [x] Flowbite integration is validated in browser and static builds.
+- [x] Global theme and theme service are configured.
+- [x] Application layout is operational.
+- [x] Navigation Bar is functional.
+- [x] Footer is functional.
+- [x] Expected routes are configured.
+- [x] Feature-oriented architecture is established.
+- [x] Design system foundations are configured.
+- [x] Responsive behavior is verified.
+- [x] Documentation is updated.
 
+---
 
+# 🏠 EP-003 Home Experience
 
-\# 🎨 EP-002 Platform Foundation
+**Status:** Completed
 
+**Target Release:** v0.3.0-alpha
 
+## Feature Overview
 
-\## Planned Features
+The objective of this Epic is to implement the primary landing page experience, introducing the personal brand, value proposition, core services, and technical positioning.
 
+### FE-007 Home Landing Page
 
+| ID | User Story | Priority | Status |
+|----|------------|----------|--------|
+| US-018 | Build Hero Section with value proposition | 🔴 High | ✅ Completed |
+| US-019 | Add primary Call to Action (CTA) elements | 🔴 High | ✅ Completed |
+| US-020 | Implement Services & Capabilities overview | 🔴 High | ✅ Completed |
+| US-021 | Showcase Skills & Featured Highlights | 🟡 Medium | ✅ Completed |
+| US-022 | Integrate Social & Contact Links | 🟡 Medium | ✅ Completed |
 
-\- Angular SSR
+---
 
-\- Tailwind CSS
+# 👨‍💻 EP-004 About
 
-\- Flowbite
+**Status:** Planned
 
-\- Routing
+**Target Release:** v0.4.0-alpha
 
-\- Layout
+## Planned Features
 
-\- Responsive Design
+- Biography
+- Timeline
+- Experience
+- Education
+- Certifications
 
-\- Theme Configuration
+---
 
+# 💼 EP-005 Portfolio
 
+**Status:** Planned
 
-Status: Planned
+**Target Release:** v0.5.0-beta
 
+## Planned Features
 
+- Project Gallery
+- Filters
+- Categories
+- Search
+- Project Details
 
-\---
+---
 
+# 📰 EP-006 Technical Blog
 
+**Status:** Planned
 
-\# 🏠 EP-003 Home Experience
+**Target Release:** v0.6.0-beta
 
+## Planned Features
 
+- Blog
+- Categories
+- Markdown Articles
+- Search
+- Tags
 
-\## Planned Features
+---
 
+# 🛠️ EP-007 Services
 
+**Status:** Planned
 
-\- Hero Section
+**Target Release:** v0.7.0-beta
 
-\- CTA
+## Planned Features
 
-\- Skills
+- Consulting
+- Software Development
+- Architecture
+- Digital Transformation
+- Contact CTA
 
-\- Featured Projects
+---
 
-\- Social Links
+# 📄 EP-008 Resume
 
+**Status:** Planned
 
+**Target Release:** v0.8.0-beta
 
-Status: Planned
+## Planned Features
 
+- Experience
+- Skills
+- Education
+- Download CV
 
+---
 
-\---
+# 📬 EP-009 Contact
 
+**Status:** Planned
 
+**Target Release:** v0.9.0-rc
 
-\# 👨‍💻 EP-004 About
+## Planned Features
 
+- Contact Form
+- Email
+- Social Links
+- Validation
 
+---
 
-\## Planned Features
+# 🚀 EP-010 Production Release
 
+**Status:** Planned
 
+**Target Release:** v1.0.0
 
-\- Biography
+## Planned Features
 
-\- Timeline
+- SEO
+- Analytics
+- Accessibility
+- Performance
+- Deployment
+- Monitoring
 
-\- Experience
+---
 
-\- Education
-
-\- Certifications
-
-
-
-Status: Planned
-
-
-
-\---
-
-
-
-\# 💼 EP-005 Portfolio
-
-
-
-\## Planned Features
-
-
-
-\- Project Gallery
-
-\- Filters
-
-\- Categories
-
-\- Search
-
-\- Project Details
-
-
-
-Status: Planned
-
-
-
-\---
-
-
-
-\# 📰 EP-006 Technical Blog
-
-
-
-\## Planned Features
-
-
-
-\- Blog
-
-\- Categories
-
-\- Markdown Articles
-
-\- Search
-
-\- Tags
-
-
-
-Status: Planned
-
-
-
-\---
-
-
-
-\# 🛠️ EP-007 Services
-
-
-
-\## Planned Features
-
-
-
-\- Consulting
-
-\- Software Development
-
-\- Architecture
-
-\- Digital Transformation
-
-\- Contact CTA
-
-
-
-Status: Planned
-
-
-
-\---
-
-
-
-\# 📄 EP-008 Resume
-
-
-
-\## Planned Features
-
-
-
-\- Experience
-
-\- Skills
-
-\- Education
-
-\- Download CV
-
-
-
-Status: Planned
-
-
-
-\---
-
-
-
-\# 📬 EP-009 Contact
-
-
-
-\## Planned Features
-
-
-
-\- Contact Form
-
-\- Email
-
-\- Social Links
-
-\- Validation
-
-
-
-Status: Planned
-
-
-
-\---
-
-
-
-\# 🚀 EP-010 Production Release
-
-
-
-\## Planned Features
-
-
-
-\- SEO
-
-\- Analytics
-
-\- Accessibility
-
-\- Performance
-
-\- Deployment
-
-\- Monitoring
-
-
-
-Status: Planned
-
-
-
-\---
-
-
-
-\# 🎯 Backlog Prioritization
-
-
+# 🎯 Backlog Prioritization
 
 | Priority | Description |
-
 |----------|-------------|
+| 🔴 High | Required for current Sprint or critical product functionality |
+| 🟡 Medium | Planned for upcoming Sprint or required supporting functionality |
+| 🟢 Low | Future enhancement or non-critical improvement |
 
-| 🔴 High | Required for current Sprint |
+---
 
-| 🟡 Medium | Planned for upcoming Sprint |
+# 📊 Backlog Management
 
-| 🟢 Low | Future enhancement |
+The Product Backlog is continuously maintained and refined.
 
+The following rules apply:
 
+- User Stories must have clear objectives and acceptance criteria.
+- Every User Story must belong to a Feature and an Epic.
+- Priorities must reflect product value, dependencies, and implementation needs.
+- Status updates must reflect actual implementation progress.
+- Completed User Stories must satisfy their acceptance criteria.
+- Sprint-level progress must be consistent with the corresponding Sprint document.
+- Changes to the Product Backlog must be reviewed and documented.
 
-\---
+**Status Definitions:**
 
+| Status | Meaning |
+|--------|---------|
+| ⏳ Planned / Pending | Not yet implemented or started |
+| 🔄 In Progress | Currently under implementation |
+| ✅ Completed | Implementation and acceptance criteria completed |
+| 🚫 Blocked | Cannot proceed due to an unresolved dependency or issue |
 
+---
 
-\# 🔗 Related Documents
+# 🔗 Related Documents
 
+## Governance
 
+- GOV-001 Project Charter
+- GOV-002 Master Document
 
-\## Governance
+## Product
 
+- PRD-001 Product Vision
+- PRD-002 Product Roadmap
 
+## Sprint
 
-\- GOV-001 Project Charter
+- SPR-001 Sprint 01
 
-\- GOV-002 Master Document
+## Standards
 
+- STD-001 Documentation Standard
+- STD-002 Repository Standard
+- STD-003 Markdown Style Guide
+- STD-004 Git Standard
+- STD-005 Branching Standard
+- STD-006 Versioning Standard
+- STD-007 Coding Standard
 
+---
 
-\## Product
-
-
-
-\- PRD-001 Product Vision
-
-\- PRD-002 Product Roadmap
-
-
-
-\## Sprint
-
-
-
-\- SPR-001 Sprint 01
-
-
-
-\---
-
-
-
-\# 📋 Revision History
-
-
+# 📋 Revision History
 
 | Version | Date | Description | Author |
-
 |----------|------|-------------|--------|
-
 | 1.0 | July 2026 | Initial version | José Carlos |
+| 1.1 | November 4, 2026 | Updated Epic statuses, incorporated Sprint 01 User Stories, documented technical implementation progress, and aligned backlog with SPR-001 v1.1. | José Carlos |
+| 1.2 | December 9, 2026 | Updated rendering architecture from SSR to SSG, marked EP-002 and EP-003 stories as Completed, and aligned design system and technical notes with the current implementation. | José Carlos |
+| 1.3 | December 10, 2026 | Updated US-014 typography nomenclature (`Manrope` & `Inter`) to match `src/styles.css` and `BRAND-001`. | José Carlos |
 
+---
 
+# 🌟 Closing Statement
 
-\---
-
-
-
-\# 🌟 Closing Statement
-
-
-
-> \*"A great product is built one backlog item at a time, guided by vision, refined through planning, and delivered through disciplined execution."\*
-
+> "A great product is built one backlog item at a time, guided by vision, refined through planning, and delivered through disciplined execution."
