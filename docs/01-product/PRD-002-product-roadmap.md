@@ -7,12 +7,12 @@
 | **Document ID** | PRD-002 |
 | **Document Name** | Product Roadmap |
 | **Project** | Project NOVA |
-| **Version** | 1.2 |
+| **Version** | 1.3 |
 | **Status** | Active |
 | **Created Date** | July 2026 |
-| **Last Updated** | November 7, 2026 |
+| **Last Updated** | December 9, 2026 |
 | **Document Owner** | José Carlos Joaquín Vázquez |
-| **Related Documents** | PRD-001 Product Vision, PRD-003 Product Backlog, GOV-002 Documentation Standard, SPR-001 Sprint 01 |
+| **Related Documents** | PRD-001 Product Vision, PRD-003 Product Backlog, STD-001 Documentation Standard, SPR-001 Sprint 01 |
 
 ---
 
@@ -35,12 +35,12 @@ The product will be developed through small, verifiable releases. Each release w
 The development strategy prioritizes:
 
 - Establishing a maintainable and scalable application architecture.
-- Implementing server-side rendering (SSR) and search engine optimization (SEO) foundations.
+- Implementing Static Site Generation (SSG) and search engine optimization (SEO) foundations.
 - Building a consistent and responsive user interface.
 - Developing the main product sections incrementally.
 - Maintaining accessibility and usability standards.
 - Ensuring code quality, documentation, and version control practices.
-- Preparing the application for deployment and production use.
+- Preparing the application for static hosting deployment and production use.
 
 ### 3.1 Release Strategy
 
@@ -49,8 +49,8 @@ The roadmap is organized into ten planned releases.
 | Version | Release Name | Main Objective | Status |
 |---|---|---|---|
 | v0.1.0-alpha | Project Foundation | Establish repository, documentation, and engineering standards. | Completed |
-| v0.2.0-alpha | Platform Foundation | Configure Angular SSR, styling tools, architecture, routing, and application layout. | In Progress |
-| v0.3.0-alpha | Home Experience | Develop the main landing page and initial user experience. | Planned |
+| v0.2.0-alpha | Platform Foundation | Configure Angular SSG, styling tools, architecture, routing, and application layout. | Completed |
+| v0.3.0-alpha | Home Experience | Develop the main landing page and initial user experience. | Completed |
 | v0.4.0-alpha | About Experience | Present professional background, profile, and technical expertise. | Planned |
 | v0.5.0-beta | Portfolio Experience | Showcase selected projects and technical work. | Planned |
 | v0.6.0-beta | Technical Blog | Establish the technical blog and content presentation system. | Planned |
@@ -102,31 +102,31 @@ The roadmap is organized into ten planned releases.
 ### Epic 2 – Platform Foundation
 
 **Release:** v0.2.0-alpha  
-**Status:** In Progress
+**Status:** Completed
 
 #### Objectives
 
-- Configure the Angular SSR workspace.
-- Integrate Tailwind CSS.
-- Integrate Flowbite with SSR compatibility.
+- Configure the Angular workspace for Static Site Generation (SSG).
+- Integrate Tailwind CSS v4.
+- Integrate Flowbite with static prerendering compatibility.
 - Establish the application architecture.
 - Configure Angular Routing.
 - Develop the main application layout, Navbar, and Footer.
-- Configure the global theme and design system.
-- Validate application responsiveness and SSR behavior.
+- Configure the global theme and NOVA design system.
+- Validate application responsiveness and SSG build output.
 
 #### Deliverables
 
-- Angular 21 SSR application structure.
-- Tailwind CSS styling pipeline.
-- Flowbite integration with SSR compatibility.
+- Angular 21 SSG application structure.
+- Tailwind CSS v4 styling pipeline.
+- Flowbite integration compatible with SSG output.
 - Feature-oriented application architecture.
 - Global layout, navigation, and footer components.
 - Configured application routes.
-- Global theme and design system.
-- NOVA official color palette.
-- Typography system (Inter and Manrope).
-- Semantic design tokens for colors, borders, radius, and shadows.
+- Global theme and NOVA design system.
+- NOVA official color palette (`#101D33` light primary, `#7BADE8` dark primary, and semantic tokens).
+- Typography system (`Hanken Grotesk` and `Onest`).
+- Semantic design tokens for colors, surfaces, borders, radius, and shadows.
 - Responsive application foundation.
 
 #### Technical Foundation
@@ -176,23 +176,23 @@ src/app/
 
 #### Implementation Progress
 
-- Angular SSR workspace: Completed.
-- Tailwind CSS integration: Completed.
-- Flowbite integration: Implemented, pending final validation.
-- Application architecture: Implemented.
-- Main application layout: In Progress.
-- Navbar and Footer: In Progress.
-- Angular Routing: In Progress.
-- Global theme and design system: Pending.
-- Responsive validation: Pending.
-- SSR validation: Pending final verification.
+- Angular SSG workspace: Completed.
+- Tailwind CSS v4 integration: Completed.
+- Flowbite integration: Completed.
+- Application architecture: Completed.
+- Main application layout: Completed.
+- Navbar and Footer: Completed.
+- Angular Routing: Completed.
+- Global theme and NOVA design system: Completed.
+- Responsive validation: Completed.
+- SSG build and prerender validation: Completed.
 
 #### Completion Criteria
 
-- Application builds successfully.
-- SSR configuration works as expected.
-- Tailwind CSS is available throughout the application.
-- Flowbite components are compatible with the SSR environment.
+- Application builds successfully as a static prerendered output.
+- SSG configuration works as expected.
+- Tailwind CSS v4 is available throughout the application.
+- Flowbite components work cleanly in static prerendered builds.
 - Main layout, Navbar, and Footer are implemented.
 - Application routes are configured.
 - Global theme and design tokens are established.
@@ -204,7 +204,7 @@ src/app/
 ### Epic 3 – Home Experience
 
 **Release:** v0.3.0-alpha  
-**Status:** Planned
+**Status:** Completed
 
 #### Objectives
 
@@ -449,7 +449,7 @@ src/app/
 
 #### Deliverables
 
-- Production-ready Angular SSR application.
+- Production-ready Angular SSG static bundle.
 - Completed application sections.
 - Final responsive validation.
 - SEO configuration and metadata.
@@ -463,8 +463,8 @@ src/app/
 #### Completion Criteria
 
 - All required product sections are implemented.
-- Application builds successfully for production.
-- SSR behavior is validated.
+- Application builds successfully as a static production bundle.
+- Prerendered static output is validated.
 - Critical navigation and user flows work correctly.
 - SEO metadata and indexing requirements are configured.
 - Responsive behavior is validated across supported screen sizes.
@@ -481,8 +481,8 @@ The following milestones represent the main checkpoints in the product developme
 | Milestone | Target Version | Description | Status |
 |---|---|---|---|
 | Repository Foundation | v0.1.0-alpha | Repository, documentation, and engineering standards established. | Completed |
-| Angular Foundation & UI Setup | v0.2.0-alpha | Angular SSR, styling tools, architecture, routing, and application layout. | In Progress |
-| First UI & Home Experience | v0.3.0-alpha | Initial landing page and main user experience. | Planned |
+| Angular Foundation & UI Setup | v0.2.0-alpha | Angular SSG, styling tools, architecture, routing, and application layout. | Completed |
+| First UI & Home Experience | v0.3.0-alpha | Initial landing page and main user experience. | Completed |
 | Portfolio Experience | v0.5.0-beta | Portfolio and project presentation available. | Planned |
 | Feature Complete / Beta Candidate | v0.8.0-beta | Main product sections implemented through Resume. | Planned |
 | Release Candidate | v0.9.0-rc | Contact experience and pre-release validation completed. | Planned |
@@ -545,15 +545,15 @@ All releases must follow the project's established technical and quality princip
 
 ### 7.2 Performance and Rendering
 
-- Use Angular Server-Side Rendering where appropriate.
-- Validate browser-only dependencies before using them in SSR-rendered components.
+- Use Angular Static Site Generation (SSG) with prerendered routes for fast static delivery.
+- Validate browser-only APIs and DOM interactions cleanly for prerendering and static builds.
 - Optimize assets and application loading behavior.
 - Avoid unnecessary client-side execution.
 - Review performance as the application grows.
 
 ### 7.3 UI and Accessibility
 
-- Use Tailwind CSS as the primary styling foundation.
+- Use Tailwind CSS v4 as the primary styling foundation.
 - Use Flowbite components where appropriate.
 - Maintain a consistent design system.
 - Follow responsive design principles.
@@ -566,7 +566,7 @@ All releases must follow the project's established technical and quality princip
 - Use semantic document structure.
 - Provide descriptive URLs.
 - Implement relevant social sharing metadata.
-- Ensure pages can be rendered and indexed appropriately.
+- Ensure prerendered pages can be indexed appropriately.
 - Review SEO requirements for each major content section.
 
 ### 7.5 Documentation and Version Control
@@ -591,7 +591,7 @@ The Product Roadmap is a strategic planning document and must remain aligned wit
 | PRD-002 Product Roadmap | Defines releases, epics, milestones, and strategic development phases. |
 | PRD-003 Product Backlog | Defines features, requirements, and user stories. |
 | SPR-XXX Sprint Documents | Define sprint objectives, tasks, and implementation progress. |
-| GOV-002 Documentation Standard | Defines documentation structure and maintenance conventions. |
+| STD-001 Documentation Standard | Defines documentation structure and maintenance conventions. |
 
 ### 8.2 Update Frequency
 
@@ -617,36 +617,30 @@ The roadmap should be reviewed:
 
 ## 9. Current Project Status
 
-As of November 7, 2026, Project NOVA has completed its initial project foundation and is progressing through the platform foundation phase.
+As of December 9, 2026, Project NOVA has completed its platform foundation and initial home experience with a static site generation (SSG) setup.
 
 ### 9.1 Completed Work
 
-- GitHub repository established.
+- GitHub repository established and environment synchronized.
 - Initial project documentation created.
-- Product vision and roadmap documented.
-- Product backlog established.
+- Product vision, roadmap, and backlog documented.
 - Documentation and engineering standards defined.
-- Angular SSR workspace created.
-- Tailwind CSS integrated.
+- Angular 21 SSG workspace and prerendering configured.
+- Tailwind CSS v4 and Flowbite integrated.
 - Feature-oriented application structure implemented.
-- Initial Flowbite integration implemented.
+- Global theme, custom theme service, and NOVA design tokens (`#101D33` / `#7BADE8`, `Hanken Grotesk` / `Onest`) configured.
+- Main layout, Navbar, Footer, routing, and Home page implemented and pushed.
 
 ### 9.2 Work in Progress
 
-- Main application layout.
-- Navbar and Footer implementation.
-- Angular Routing validation.
-- Flowbite SSR compatibility validation.
-- Global theme and design system definition.
-- Responsive behavior validation.
+- Final review and alignment of project documentation across `docs/` and `README.md`.
+- Preparation of upcoming feature sections (`About`, `Portfolio`, `Services`, `Blog`, `Resume`, `Contact`).
 
 ### 9.3 Upcoming Work
 
-- Complete the platform foundation.
-- Establish global design tokens.
-- Finalize the main layout and navigation.
-- Validate SSR behavior and responsive presentation.
-- Begin implementation of the Home Experience.
+- Implement the `About` experience (`v0.4.0-alpha`).
+- Build the `Portfolio` experience (`v0.5.0-beta`).
+- Develop remaining sections through `v1.0.0` static production release.
 
 The detailed implementation status of individual user stories is maintained in **PRD-003 Product Backlog** and the corresponding sprint documentation.
 
@@ -659,8 +653,8 @@ The detailed implementation status of individual user stories is maintained in *
 | 1.0 | July 2026 | José Carlos Joaquín Vázquez | Initial Product Roadmap document. |
 | 1.1 | November 4, 2026 | José Carlos Joaquín Vázquez | Updated roadmap progress, release statuses, and alignment with Sprint 01 and Product Backlog. |
 | 1.2 | November 7, 2026 | José Carlos Joaquín Vázquez | Refined Epic 2 implementation progress, updated milestone definitions, clarified release criteria, and aligned roadmap governance with the current project structure. |
+| 1.3 | December 9, 2026 | José Carlos Joaquín Vázquez | Updated rendering strategy from SSR to SSG, aligned design tokens and typography with NOVA identity, and updated Epic 2 / Epic 3 completion status. |
 
 ---
 
 **End of Document**
-

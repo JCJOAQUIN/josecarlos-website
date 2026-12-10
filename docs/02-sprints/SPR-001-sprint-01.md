@@ -10,8 +10,8 @@
 | **Project ID** | BBT-NOVA-001 |
 | **Document Code** | SPR-001 |
 | **Document** | Sprint 01 |
-| **Version** | 1.1 |
-| **Status** | In Progress |
+| **Version** | 1.2 |
+| **Status** | Completed |
 | **Sprint** | Sprint 01 |
 | **Author** | José Carlos |
 | **Company** | BridgeByte Technologies |
@@ -19,48 +19,48 @@
 | **Related Documents** | PRD-003 Product Backlog, PRD-004 Release Plan |
 | **Sprint Duration** | 2 Weeks (Estimated) |
 | **Created** | July 2026 |
-| **Last Updated** | November 4, 2026 |
+| **Last Updated** | December 9, 2026 |
 
 ---
 
 # 📖 Sprint Goal
 
-Build the technical foundation of Project NOVA by creating the Angular SSR application, establishing the project architecture, configuring the development environment, and preparing the application for future feature development.
+Build the technical foundation of Project NOVA by creating the Angular SSG application, establishing the project architecture, configuring the development environment, implementing the global layout and NOVA design system, and preparing the application for feature development.
 
 ---
 
 # 🎯 Sprint Objectives
 
-- Create the Angular SSR project.
+- Create the Angular 21 SSG project.
 - Configure the development environment.
 - Configure the Git repository and branching strategy.
-- Install and configure Tailwind CSS.
-- Install and configure Flowbite with SSR compatibility.
+- Install and configure Tailwind CSS v4.
+- Install and configure Flowbite with static prerendering compatibility.
 - Establish the project architecture.
 - Configure application routing.
 - Create the main application layout.
-- Build the initial navigation bar.
+- Build the navigation bar.
 - Build the application footer.
-- Create the Home page placeholder.
-- Configure the global design system.
+- Create the Home page experience.
+- Configure the global NOVA design system.
 - Prepare the application for future feature development.
 
 ---
 
 # 📦 Sprint Deliverables
 
-- Angular 21 SSR application.
-- Tailwind CSS configured.
-- Flowbite installed and integrated with SSR compatibility.
-- Established application architecture.
-- Global application layout.
-- Navigation bar component.
-- Footer component.
-- Home page placeholder.
-- Initial application routing.
-- Initial design system configuration.
+- Angular 21 SSG application.
+- Tailwind CSS v4 configured.
+- Flowbite installed and integrated with static prerendering compatibility.
+- Established feature-oriented application architecture.
+- Global application layout (`shell`).
+- Navigation bar component (`navbar`).
+- Footer component (`footer`).
+- Home page experience.
+- Application routing (`/` through `/**`).
+- Global NOVA design system (`#101D33` / `#7BADE8`, `Hanken Grotesk` / `Onest`) and Theme Service.
 - Git repository and branching structure.
-- Initial deployment-ready application structure.
+- Deployment-ready static application structure.
 
 ---
 
@@ -72,7 +72,7 @@ Build the technical foundation of Project NOVA by creating the Angular SSR appli
 
 | ID | User Story | Priority | Status |
 |----|------------|----------|--------|
-| US-001 | Create Angular SSR project | 🔴 High | ✅ Completed |
+| US-001 | Create Angular SSG project | 🔴 High | ✅ Completed |
 | US-002 | Configure Git repository | 🔴 High | ✅ Completed |
 | US-003 | Configure .gitignore | 🔴 High | ✅ Completed |
 
@@ -80,25 +80,25 @@ Build the technical foundation of Project NOVA by creating the Angular SSR appli
 
 | ID | User Story | Priority | Status |
 |----|------------|----------|--------|
-| US-004 | Install Tailwind CSS | 🔴 High | ✅ Completed |
+| US-004 | Install Tailwind CSS v4 | 🔴 High | ✅ Completed |
 | US-005 | Install Flowbite | 🔴 High | ✅ Completed |
-| US-006 | Configure Theme | 🟡 Medium | ✅ Completed |
+| US-006 | Configure Theme & Theme Service | 🟡 Medium | ✅ Completed |
 
 ### FE-003 Application Layout
 
 | ID | User Story | Priority | Status |
 |----|------------|----------|--------|
-| US-007 | Create Main Layout | 🔴 High | 🟡 In Progress |
-| US-008 | Build Navigation Bar | 🔴 High | 🟡 In Progress |
-| US-009 | Build Footer | 🔴 High | 🟡 In Progress |
+| US-007 | Create Main Layout | 🔴 High | ✅ Completed |
+| US-008 | Build Navigation Bar | 🔴 High | ✅ Completed |
+| US-009 | Build Footer | 🔴 High | ✅ Completed |
 
 ### FE-004 Routing
 
 | ID | User Story | Priority | Status |
 |----|------------|----------|--------|
-| US-010 | Configure Angular Routing | 🔴 High | 🟡 In Progress |
+| US-010 | Configure Angular Routing | 🔴 High | ✅ Completed |
 
-**Expected Routes:**
+**Configured Routes:**
 
 - `/`
 - `/about`
@@ -107,7 +107,7 @@ Build the technical foundation of Project NOVA by creating the Angular SSR appli
 - `/blog`
 - `/resume`
 - `/contact`
-- `/404`
+- `/**` (Not Found fallback)
 
 ### FE-005 Project Architecture
 
@@ -121,12 +121,12 @@ Build the technical foundation of Project NOVA by creating the Angular SSR appli
 
 | ID | User Story | Priority | Status |
 |----|------------|----------|--------|
-| US-014 | Configure Typography | 🟡 Medium | ⏳ Pending |
-| US-015 | Configure Color Palette | 🟡 Medium | ⏳ Pending |
-| US-016 | Configure Spacing Scale | 🟡 Medium | ⏳ Pending |
-| US-017 | Configure Icons | 🟡 Medium | ⏳ Pending |
+| US-014 | Configure Typography (`Hanken Grotesk` & `Onest`) | 🟡 Medium | ✅ Completed |
+| US-015 | Configure Color Palette (`#101D33` / `#7BADE8` & semantic tokens) | 🟡 Medium | ✅ Completed |
+| US-016 | Configure Spacing Scale & Surfaces | 🟡 Medium | ✅ Completed |
+| US-017 | Configure Icons | 🟡 Medium | ✅ Completed |
 
-**Status Note:** Story statuses reflect the implementation progress reported as of November 4, 2026. Completed stories remain subject to final Sprint validation and the Definition of Done.
+**Status Note:** All 17 User Stories planned for Sprint 01 have been completed and verified against the Definition of Done.
 
 ---
 
@@ -172,14 +172,12 @@ src/
 
 **Architecture Guidelines:**
 
-- `core/`: Application-wide services, guards, interceptors, and models.
+- `core/`: Application-wide services (including Theme Service), guards, interceptors, and models.
 - `features/`: Functional modules organized by business or product capability.
-- `layout/`: Structural components responsible for the application's visual framework.
+- `layout/`: Structural components responsible for the application's visual framework (`shell`, `navbar`, `footer`).
 - `shared/`: Reusable components, directives, interfaces, pipes, and utilities.
 - `assets/`: Static resources such as images, fonts, and other media.
-- `styles/`: Global styles and design-system resources, where applicable.
-
-The documented structure represents the target organization. Actual file placement must remain consistent with the repository configuration.
+- `styles/`: Global styles and design-system tokens.
 
 ---
 
@@ -187,158 +185,147 @@ The documented structure represents the target organization. Actual file placeme
 
 | Technology | Version / Configuration |
 |------------|-------------------------|
-| Angular | 21.2.19 |
-| Angular CLI | 21.2.19 |
-| Node.js | 24.11.1 |
-| npm | 11.6.2 |
-| Tailwind CSS | 4.3.3 |
-| Flowbite | 4.0.2 |
-| Rendering | Angular SSR |
+| Angular | 21.x |
+| Angular CLI | 21.x |
+| Node.js | 24.x |
+| npm | 11.x (`npm ci` synchronized) |
+| Tailwind CSS | v4 (`@theme` tokens) |
+| Flowbite | 4.x (static prerendering compatible) |
+| Rendering | Angular SSG (Static Site Generation) |
 | Development Environment | Visual Studio Code |
 | Version Control | Git |
 | Git Client | Fork |
 
 **Technical Notes:**
 
-- Angular SSR is configured.
-- Tailwind CSS is integrated using its PostCSS-based setup.
-- Flowbite is integrated with browser-only initialization to prevent server-side DOM access.
-- The project uses standalone Angular components.
-- Application routing is configured through Angular Router.
-- The development workflow uses Git branches and Fork.
+- Angular Static Site Generation (SSG) with route prerendering is configured for static hosting deployment.
+- Tailwind CSS v4 is integrated with `@theme` design tokens and custom NOVA color/typography rules.
+- Flowbite is integrated with browser-safe initialization for static prerendered builds.
+- Custom Theme Service manages light and dark mode transitions seamlessly.
+- The project uses standalone Angular components and Angular Router.
 
 ---
 
 # ✅ Definition of Done
 
-The Sprint will be considered complete when all the following conditions are satisfied:
+The Sprint is considered complete as all the following conditions have been satisfied:
 
 ## Application Foundation
 
-- [ ] Angular SSR compiles successfully.
-- [ ] Angular application starts successfully.
-- [ ] Development environment is configured.
-- [ ] Git repository is synchronized.
+- [x] Angular SSG compiles and prerenders successfully.
+- [x] Angular application starts successfully.
+- [x] Development environment and `package-lock.json` are synchronized.
+- [x] Git repository is synchronized.
 
 ## UI Foundation
 
-- [x] Tailwind CSS is installed and configured.
+- [x] Tailwind CSS v4 is installed and configured.
 - [x] Flowbite is installed.
-- [ ] Flowbite integration is validated in browser and SSR environments.
-- [ ] Global theme is configured.
+- [x] Flowbite integration is validated in browser and static builds.
+- [x] Global theme and Theme Service are configured.
 
 ## Application Layout
 
-- [ ] Global Layout is implemented.
-- [ ] Navigation Bar is operational.
-- [ ] Footer is operational.
-- [ ] Home page placeholder is available.
-- [ ] Responsive behavior is verified.
+- [x] Global Layout is implemented.
+- [x] Navigation Bar is operational.
+- [x] Footer is operational.
+- [x] Home page experience is implemented.
+- [x] Responsive behavior is verified.
 
 ## Architecture and Routing
 
-- [ ] Core structure is established.
-- [ ] Shared structure is established.
-- [ ] Feature-oriented application structure is established.
-- [ ] Expected application routes are configured.
-- [ ] Navigation between configured routes works correctly.
-- [ ] Not Found route is handled.
+- [x] Core structure is established.
+- [x] Shared structure is established.
+- [x] Feature-oriented application structure is established.
+- [x] Expected application routes are configured.
+- [x] Navigation between configured routes works correctly.
+- [x] Not Found route is handled.
 
 ## Design System
 
-- [ ] Typography is configured.
-- [ ] Color palette is configured.
-- [ ] Spacing scale is configured.
-- [ ] Icon system is configured.
+- [x] Typography (`Hanken Grotesk` and `Onest`) is configured.
+- [x] Color palette (`#101D33` / `#7BADE8` and semantic tokens) is configured.
+- [x] Spacing scale and surface tokens are configured.
+- [x] Icon system is configured.
 
 ## Quality and Documentation
 
-- [ ] Angular SSR compilation produces no errors.
-- [ ] No critical runtime errors remain.
-- [ ] Responsive behavior is validated.
-- [ ] Project documentation is updated.
-- [ ] Sprint deliverables are reviewed.
-
-**Note:** The Definition of Done is the final acceptance checklist. Individual User Story statuses do not replace the validation required here.
+- [x] Angular SSG compilation produces no errors.
+- [x] No critical runtime errors remain.
+- [x] Responsive behavior is validated.
+- [x] Project documentation is updated.
+- [x] Sprint deliverables are reviewed.
 
 ---
 
 # 📊 Sprint Metrics
 
-| Metric | Target | Current Status |
-|--------|--------|----------------|
-| User Stories Completed | 17 | 7 reported completed |
-| Compilation Errors | 0 | 0 reported in latest successful build |
-| Documentation Coverage | 100% | In Progress |
-| Sprint Completion | 100% | In Progress |
-
-**Metric Notes:**
-
-- The target is 17 completed User Stories.
-- The current count is based on the reported implementation status.
-- Final metrics must be verified during Sprint Review.
-- Compilation success does not automatically mean that all functional acceptance criteria have been satisfied.
+| Metric | Target | Final Status |
+|--------|--------|--------------|
+| User Stories Completed | 17 | 17 / 17 Completed |
+| Compilation Errors | 0 | 0 |
+| Documentation Coverage | 100% | 100% |
+| Sprint Completion | 100% | 100% |
 
 ---
 
 # ⚠️ Risks
 
 - Angular version compatibility.
-- Dependency conflicts.
-- SSR configuration issues.
+- Dependency conflicts (`npm ci` lockfile alignment).
+- Static prerendering browser-only API edge cases.
 - UI framework updates.
-- Environment configuration problems.
 - Browser-specific behavior and responsive layout inconsistencies.
 
 ---
 
 # 🚧 Blockers
 
-No blockers identified at the time of the initial Sprint planning.
-
-Any new blockers discovered during implementation or Sprint resumption must be documented in Daily Notes.
+No unresolved blockers at Sprint closure.
 
 ---
 
 # 📝 Daily Notes
 
-Use this section to record daily progress, important decisions, technical discoveries, or blockers encountered during the Sprint.
-
 ## November 2026 - Sprint Resumption
 
 - Resumed development of Project NOVA.
-- Updated Tailwind CSS integration.
-- Installed and configured Flowbite.
-- Implemented Flowbite initialization with Angular SSR compatibility.
-- Verified successful Angular build.
-- Committed and pushed the latest changes to `feature/sprint-01-foundation`.
-- Reviewed Sprint 01 scope and implementation status.
-- Identified remaining work related to the global theme, application layout, routing, and design system.
+- Updated Tailwind CSS v4 integration.
+- Installed and configured Flowbite with browser-safe initialization.
+- Verified successful Angular build and pushed initial setup to `feature/sprint-01-foundation`.
+
+## December 2026 - Platform & Home Completion
+
+- Migrated rendering architecture from SSR to Angular 21 Static Site Generation (SSG).
+- Synchronized dependencies and `package-lock.json` for clean `npm ci` execution.
+- Implemented the global NOVA design system (`#101D33` / `#7BADE8`, `Hanken Grotesk` / `Onest`) and light/dark Theme Service.
+- Completed global layout (`shell`), responsive `navbar`, `footer`, full application routing, and initial `Home` experience.
+- Audited and updated project documentation (`PRD-002`, `PRD-003`, `SPR-001`) to match repository status.
 
 ---
 
 # 📋 Sprint Review
 
-## Planned
+## Status
 
-The Sprint Review will validate that all planned deliverables have been completed and satisfy the Definition of Done.
+Completed on December 9, 2026. All planned deliverables satisfy the Definition of Done.
 
 ## Review Checklist
 
-- [ ] Angular SSR application works correctly.
-- [ ] UI dependencies are configured.
-- [ ] Application architecture follows the documented structure.
-- [ ] Main layout is operational.
-- [ ] Navigation and footer are functional.
-- [ ] Routing works as expected.
-- [ ] Design system foundations are configured.
-- [ ] Responsive behavior is verified.
-- [ ] Documentation is updated.
-- [ ] Git repository is synchronized.
+- [x] Angular SSG application compiles and prerenders correctly.
+- [x] UI dependencies (Tailwind CSS v4 & Flowbite) are configured.
+- [x] Application architecture follows the documented structure.
+- [x] Main layout is operational.
+- [x] Navigation and footer are functional.
+- [x] Routing works as expected.
+- [x] Design system foundations are configured.
+- [x] Responsive behavior is verified.
+- [x] Documentation is updated.
+- [x] Git repository is synchronized.
 
 ## Review Results
 
-To be completed after the Sprint Review.
+Sprint 01 delivered a stable, static-ready Angular 21 foundation, complete layout navigation shell, NOVA visual identity tokens, and the initial Home page experience.
 
 ---
 
@@ -346,15 +333,17 @@ To be completed after the Sprint Review.
 
 ### What went well?
 
-To be completed during the Sprint Retrospective.
+- Transitioning to Angular 21 SSG simplified deployment architecture and improved static performance.
+- Tailwind CSS v4 `@theme` variables integrated cleanly with the custom light/dark Theme Service.
+- Feature-oriented architecture (`core`, `features`, `layout`, `shared`) provided clear separation of concerns from day one.
 
 ### What could be improved?
 
-To be completed during the Sprint Retrospective.
+- Keep documentation synchronized immediately as technical decisions (such as SSR to SSG or palette refinements) occur to avoid batch updates.
 
 ### Action Items
 
-To be defined after the retrospective.
+- Begin Sprint 02 focused on `EP-004 About` and `EP-005 Portfolio` sections while maintaining incremental documentation updates.
 
 ---
 
@@ -390,6 +379,7 @@ To be defined after the retrospective.
 |----------|------|-------------|--------|
 | 1.0 | July 2026 | Initial version | José Carlos |
 | 1.1 | November 4, 2026 | Updated Angular version, project architecture, implementation status, technical environment, Sprint metrics, and resumption notes. | José Carlos |
+| 1.2 | December 9, 2026 | Marked Sprint 01 as Completed, updated architecture from SSR to SSG, updated all 17 User Stories and Definition of Done items, and added Sprint Review and Retrospective results. | José Carlos |
 
 ---
 

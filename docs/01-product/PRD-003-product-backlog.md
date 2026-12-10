@@ -10,14 +10,14 @@
 | **Project ID** | BBT-NOVA-001 |
 | **Document Code** | PRD-003 |
 | **Document** | Product Backlog |
-| **Version** | 1.1 |
+| **Version** | 1.3 |
 | **Status** | Active |
 | **Author** | José Carlos |
 | **Company** | BridgeByte Technologies |
 | **Framework** | BridgeByte Engineering Framework (BBEF) |
 | **Related Documents** | PRD-001 Product Vision, PRD-002 Product Roadmap, SPR-001 Sprint 01 |
 | **Created** | July 2026 |
-| **Last Updated** | November 4, 2026 |
+| **Last Updated** | December 10, 2026 |
 
 ---
 
@@ -66,8 +66,8 @@ Definition of Done
 | Epic ID | Epic | Release | Status |
 |----------|------|----------|--------|
 | EP-001 | Project Foundation | v0.1.0-alpha | ✅ Completed |
-| EP-002 | Platform Foundation | v0.2.0-alpha | 🔄 In Progress |
-| EP-003 | Home Experience | v0.3.0-alpha | ⏳ Planned |
+| EP-002 | Platform Foundation | v0.2.0-alpha | ✅ Completed |
+| EP-003 | Home Experience | v0.3.0-alpha | ✅ Completed |
 | EP-004 | About | v0.4.0-alpha | ⏳ Planned |
 | EP-005 | Portfolio | v0.5.0-beta | ⏳ Planned |
 | EP-006 | Technical Blog | v0.6.0-beta | ⏳ Planned |
@@ -76,7 +76,7 @@ Definition of Done
 | EP-009 | Contact | v0.9.0-rc | ⏳ Planned |
 | EP-010 | Production Release | v1.0.0 | ⏳ Planned |
 
-**Status Note:** EP-001 represents the initial repository, documentation, and engineering standards foundation. EP-002 covers the technical platform implementation and remains in progress until Sprint 01 is completed.
+**Status Note:** EP-001, EP-002, and EP-003 have been completed, establishing the repository governance, static site generation (SSG) platform foundation, NOVA design system, global layout, and initial Home Experience.
 
 ---
 
@@ -183,19 +183,19 @@ So that all projects follow consistent practices.
 
 # 🎨 EP-002 Platform Foundation
 
-**Status:** In Progress
+**Status:** Completed
 
 **Target Release:** v0.2.0-alpha
 
 ## Feature Overview
 
-The objective of this Epic is to establish the technical platform required for Project NOVA, including Angular SSR, UI dependencies, application architecture, routing, layout, and the initial design system.
+The objective of this Epic is to establish the technical platform required for Project NOVA, including Angular Static Site Generation (SSG), UI dependencies, application architecture, routing, layout, and the initial NOVA design system.
 
 ### FE-001 Angular Workspace
 
 | ID | User Story | Priority | Status |
 |----|------------|----------|--------|
-| US-001 | Create Angular SSR project | 🔴 High | ✅ Completed |
+| US-001 | Create Angular SSG project | 🔴 High | ✅ Completed |
 | US-002 | Configure Git repository | 🔴 High | ✅ Completed |
 | US-003 | Configure .gitignore | 🔴 High | ✅ Completed |
 
@@ -203,25 +203,25 @@ The objective of this Epic is to establish the technical platform required for P
 
 | ID | User Story | Priority | Status |
 |----|------------|----------|--------|
-| US-004 | Install Tailwind CSS | 🔴 High | ✅ Completed |
+| US-004 | Install Tailwind CSS v4 | 🔴 High | ✅ Completed |
 | US-005 | Install Flowbite | 🔴 High | ✅ Completed |
-| US-006 | Configure Theme | 🟡 Medium | ✅ Completed |
+| US-006 | Configure Theme & Theme Service | 🟡 Medium | ✅ Completed |
 
 ### FE-003 Application Layout
 
 | ID | User Story | Priority | Status |
 |----|------------|----------|--------|
-| US-007 | Create Main Layout | 🔴 High | 🟡 In Progress |
-| US-008 | Build Navigation Bar | 🔴 High | 🟡 In Progress |
-| US-009 | Build Footer | 🔴 High | 🟡 In Progress |
+| US-007 | Create Main Layout | 🔴 High | ✅ Completed |
+| US-008 | Build Navigation Bar | 🔴 High | ✅ Completed |
+| US-009 | Build Footer | 🔴 High | ✅ Completed |
 
 ### FE-004 Routing
 
 | ID | User Story | Priority | Status |
 |----|------------|----------|--------|
-| US-010 | Configure Angular Routing | 🔴 High | 🟡 In Progress |
+| US-010 | Configure Angular Routing | 🔴 High | ✅ Completed |
 
-**Expected Routes:**
+**Configured Routes:**
 
 - `/`
 - `/about`
@@ -230,7 +230,7 @@ The objective of this Epic is to establish the technical platform required for P
 - `/blog`
 - `/resume`
 - `/contact`
-- `/404`
+- `/**` (Not Found fallback)
 
 ### FE-005 Project Architecture
 
@@ -244,51 +244,56 @@ The objective of this Epic is to establish the technical platform required for P
 
 | ID | User Story | Priority | Status |
 |----|------------|----------|--------|
-| US-014 | Configure Typography | 🟡 Medium | ⏳ Pending |
-| US-015 | Configure Color Palette | 🟡 Medium | ⏳ Pending |
-| US-016 | Configure Spacing Scale | 🟡 Medium | ⏳ Pending |
-| US-017 | Configure Icons | 🟡 Medium | ⏳ Pending |
+| US-014 | Configure Typography (`Manrope` & `Inter`) | 🟡 Medium | ✅ Completed |
+| US-015 | Configure Color Palette (`#101D33` / `#7BADE8` & semantic tokens) | 🟡 Medium | ✅ Completed |
+| US-016 | Configure Spacing Scale & Surfaces | 🟡 Medium | ✅ Completed |
+| US-017 | Configure Icons | 🟡 Medium | ✅ Completed |
 
 ### Technical Notes
 
-- Angular 21.2.19 is used as the application framework.
-- Angular SSR is configured.
-- Tailwind CSS 4.3.3 is installed and configured.
-- Flowbite 4.0.2 is installed and integrated.
-- Flowbite initialization uses browser-only execution to maintain SSR compatibility.
+- Angular 21 is used as the application framework with Static Site Generation (SSG) and route prerendering.
+- Tailwind CSS v4 is installed and configured via `@theme` design tokens.
+- Flowbite is installed and integrated with static prerendering compatibility.
+- Custom theme service supports light and dark modes seamlessly.
 - The application follows a feature-oriented architecture.
 - The application uses standalone Angular components.
 
 ### Definition of Done
 
-- [ ] Angular SSR compiles successfully.
-- [ ] Tailwind CSS is configured.
-- [ ] Flowbite integration is validated in browser and SSR environments.
-- [ ] Global theme is configured.
-- [ ] Application layout is operational.
-- [ ] Navigation Bar is functional.
-- [ ] Footer is functional.
-- [ ] Expected routes are configured.
-- [ ] Feature-oriented architecture is established.
-- [ ] Design system foundations are configured.
-- [ ] Responsive behavior is verified.
-- [ ] Documentation is updated.
+- [x] Angular SSG compiles and prerenders successfully.
+- [x] Tailwind CSS v4 is configured.
+- [x] Flowbite integration is validated in browser and static builds.
+- [x] Global theme and theme service are configured.
+- [x] Application layout is operational.
+- [x] Navigation Bar is functional.
+- [x] Footer is functional.
+- [x] Expected routes are configured.
+- [x] Feature-oriented architecture is established.
+- [x] Design system foundations are configured.
+- [x] Responsive behavior is verified.
+- [x] Documentation is updated.
 
 ---
 
 # 🏠 EP-003 Home Experience
 
-**Status:** Planned
+**Status:** Completed
 
 **Target Release:** v0.3.0-alpha
 
-## Planned Features
+## Feature Overview
 
-- Hero Section
-- Call to Action (CTA)
-- Skills
-- Featured Projects
-- Social Links
+The objective of this Epic is to implement the primary landing page experience, introducing the personal brand, value proposition, core services, and technical positioning.
+
+### FE-007 Home Landing Page
+
+| ID | User Story | Priority | Status |
+|----|------------|----------|--------|
+| US-018 | Build Hero Section with value proposition | 🔴 High | ✅ Completed |
+| US-019 | Add primary Call to Action (CTA) elements | 🔴 High | ✅ Completed |
+| US-020 | Implement Services & Capabilities overview | 🔴 High | ✅ Completed |
+| US-021 | Showcase Skills & Featured Highlights | 🟡 Medium | ✅ Completed |
+| US-022 | Integrate Social & Contact Links | 🟡 Medium | ✅ Completed |
 
 ---
 
@@ -472,6 +477,8 @@ The following rules apply:
 |----------|------|-------------|--------|
 | 1.0 | July 2026 | Initial version | José Carlos |
 | 1.1 | November 4, 2026 | Updated Epic statuses, incorporated Sprint 01 User Stories, documented technical implementation progress, and aligned backlog with SPR-001 v1.1. | José Carlos |
+| 1.2 | December 9, 2026 | Updated rendering architecture from SSR to SSG, marked EP-002 and EP-003 stories as Completed, and aligned design system and technical notes with the current implementation. | José Carlos |
+| 1.3 | December 10, 2026 | Updated US-014 typography nomenclature (`Manrope` & `Inter`) to match `src/styles.css` and `BRAND-001`. | José Carlos |
 
 ---
 
