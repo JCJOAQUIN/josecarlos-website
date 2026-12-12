@@ -1,0 +1,34 @@
+<section class="bg-nova-surface py-16 sm:py-20">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+    <div
+      class="rounded-nova-card border border-nova-border bg-nova-card p-8 shadow-nova-card sm:p-12"
+    >
+      <div class="max-w-2xl">
+        <p class="text-xs font-semibold uppercase tracking-wider text-nova-secondary">
+          {{ content().eyebrow }}
+        </p>
+        <h2 class="mt-2 font-heading text-2xl font-bold text-nova-title sm:text-3xl">
+          {{ content().title }}
+        </h2>
+        <p class="mt-3 text-base leading-relaxed text-nova-text">
+          {{ content().description }}
+        </p>
+
+        <div class="mt-8 flex flex-wrap gap-4">
+          <a
+            [routerLink]="content().primaryAction.route"
+            class="inline-flex items-center justify-center rounded-nova-btn bg-nova-secondary px-5 py-3 text-sm font-semibold text-white transition hover:bg-nova-secondary-hover"
+          >
+            {{ content().primaryAction.label }}
+          </a>
+          <a
+            [routerLink]="content().secondaryAction.route"
+            class="inline-flex items-center justify-center rounded-nova-btn border border-nova-border bg-nova-surface px-5 py-3 text-sm font-semibold text-nova-title transition hover:border-nova-secondary hover:text-nova-secondary"
+          >
+            {{ content().secondaryAction.label }}
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
