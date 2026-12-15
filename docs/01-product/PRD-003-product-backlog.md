@@ -10,14 +10,14 @@
 | **Project ID** | BBT-NOVA-001 |
 | **Document Code** | PRD-003 |
 | **Document** | Product Backlog |
-| **Version** | 1.3 |
+| **Version** | 1.4 |
 | **Status** | Active |
 | **Author** | José Carlos |
 | **Company** | BridgeByte Technologies |
 | **Framework** | BridgeByte Engineering Framework (BBEF) |
-| **Related Documents** | PRD-001 Product Vision, PRD-002 Product Roadmap, SPR-001 Sprint 01 |
+| **Related Documents** | PRD-001 Product Vision, PRD-002 Product Roadmap, SPR-001 Sprint 01, SPR-002 Sprint 02 |
 | **Created** | July 2026 |
-| **Last Updated** | December 10, 2026 |
+| **Last Updated** | December 15, 2026 |
 
 ---
 
@@ -68,7 +68,7 @@ Definition of Done
 | EP-001 | Project Foundation | v0.1.0-alpha | ✅ Completed |
 | EP-002 | Platform Foundation | v0.2.0-alpha | ✅ Completed |
 | EP-003 | Home Experience | v0.3.0-alpha | ✅ Completed |
-| EP-004 | About | v0.4.0-alpha | ⏳ Planned |
+| EP-004 | About | v0.4.0-alpha | ✅ Completed |
 | EP-005 | Portfolio | v0.5.0-beta | ⏳ Planned |
 | EP-006 | Technical Blog | v0.6.0-beta | ⏳ Planned |
 | EP-007 | Services | v0.7.0-beta | ⏳ Planned |
@@ -76,7 +76,7 @@ Definition of Done
 | EP-009 | Contact | v0.9.0-rc | ⏳ Planned |
 | EP-010 | Production Release | v1.0.0 | ⏳ Planned |
 
-**Status Note:** EP-001, EP-002, and EP-003 have been completed, establishing the repository governance, static site generation (SSG) platform foundation, NOVA design system, global layout, and initial Home Experience.
+**Status Note:** EP-001, EP-002, EP-003, and EP-004 have been completed, establishing the repository governance, static site generation (SSG) platform foundation, NOVA design system, global layout, Home Experience, and modular About Experience (`/about`).
 
 ---
 
@@ -299,17 +299,31 @@ The objective of this Epic is to implement the primary landing page experience, 
 
 # 👨‍💻 EP-004 About
 
-**Status:** Planned
+**Status:** Completed
 
 **Target Release:** v0.4.0-alpha
 
-## Planned Features
+## Feature Overview
 
-- Biography
-- Timeline
-- Experience
-- Education
-- Certifications
+The objective of this Epic is to deliver a cohesive, responsive About Experience (`/about`) communicating José Carlos Joaquín Vázquez's engineering profile, verified career timeline, technical stack, academic education, certifications, and engineering principles under the NOVA Design System (`BRAND-001`) and Angular 21 SSG.
+
+### FE-008 About Experience Page
+
+| ID | User Story | Priority | Status |
+|----|------------|----------|--------|
+| US-013 | Build About Hero section with professional biography, engineering philosophy, and BridgeByte Technologies context | 🔴 High | ✅ Completed |
+| US-014 | Build interactive career and milestone timeline with responsive vertical alignment and category filtering | 🔴 High | ✅ Completed |
+| US-015 | Present core technical skills, engineering principles, and tooling stack across Full Stack, .NET, SQL Server, and ETL domains | 🔴 High | ✅ Completed |
+| US-016 | Display academic education (ITSJC), ELASH II B1 English, and verified technical certifications | 🟡 Medium | ✅ Completed |
+| US-017 | Ensure seamless Light/Dark mode contrast, route SEO/Open Graph metadata, and Angular SSG static prerendering (`npm run build`) | 🔴 High | ✅ Completed |
+
+### Definition of Done
+
+- [x] Modular `about` feature structure (`about-page`, `about-hero`, `about-timeline`, `about-principles`, `about-cta`) implemented.
+- [x] Verified CV trajectory, skills, education, and certifications structured in `about.data.ts` and `about.model.ts`.
+- [x] Light and Dark themes validated with NOVA semantic tokens.
+- [x] SEO `Title` and Open Graph `Meta` tags configured and verified via `npm run build` SSG prerendering.
+- [x] Documentation updated in `SPR-002`, `PRD-003`, and `docs/README.md`.
 
 ---
 
@@ -458,6 +472,7 @@ The following rules apply:
 ## Sprint
 
 - SPR-001 Sprint 01
+- SPR-002 Sprint 02
 
 ## Standards
 
@@ -479,6 +494,7 @@ The following rules apply:
 | 1.1 | November 4, 2026 | Updated Epic statuses, incorporated Sprint 01 User Stories, documented technical implementation progress, and aligned backlog with SPR-001 v1.1. | José Carlos |
 | 1.2 | December 9, 2026 | Updated rendering architecture from SSR to SSG, marked EP-002 and EP-003 stories as Completed, and aligned design system and technical notes with the current implementation. | José Carlos |
 | 1.3 | December 10, 2026 | Updated US-014 typography nomenclature (`Manrope` & `Inter`) to match `src/styles.css` and `BRAND-001`. | José Carlos |
+| 1.4 | December 15, 2026 | Marked EP-004 (`About`) and Sprint 02 user stories (`US-013`–`US-017`) as Completed and added `SPR-002` reference. | José Carlos |
 
 ---
 

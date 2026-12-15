@@ -4,7 +4,7 @@ import { HomePage } from './features/home/pages/home-page/home-page';
 // Importa aquí tus demás páginas conforme las vayas creando:
 // import { PortfolioPage } from './features/portfolio/pages/portfolio-page/portfolio-page';
 // import { ServicesPage } from './features/services/pages/services-page/services-page';
-// import { AboutPage } from './features/about/pages/about-page/about-page';
+import { AboutPage } from './features/about/pages/about-page/about-page';
 // import { BlogPage } from './features/blog/pages/blog-page/blog-page';
 // import { ResumePage } from './features/resume/pages/resume-page/resume-page';
 // import { ContactPage } from './features/contact/pages/contact-page/contact-page';
@@ -18,9 +18,12 @@ export const routes: Routes = [
         path: '',
         component: HomePage,
       },
+      { 
+        path: 'about', 
+        component: AboutPage
+      },
       // { path: 'portfolio', component: PortfolioPage },
       // { path: 'services', component: ServicesPage },
-      // { path: 'about', component: AboutPage },
       // { path: 'blog', component: BlogPage },
       // { path: 'resume', component: ResumePage },
       // { path: 'contact', component: ContactPage },
