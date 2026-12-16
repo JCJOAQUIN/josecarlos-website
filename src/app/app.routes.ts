@@ -5,7 +5,7 @@ import { HomePage } from './features/home/pages/home-page/home-page';
 import { PortfolioPage } from './features/portfolio/pages/portfolio-page/portfolio-page';
 // import { ServicesPage } from './features/services/pages/services-page/services-page';
 import { AboutPage } from './features/about/pages/about-page/about-page';
-// import { BlogPage } from './features/blog/pages/blog-page/blog-page';
+import { BlogPageComponent } from './features/blog/pages/blog-page/blog-page';
 // import { ResumePage } from './features/resume/pages/resume-page/resume-page';
 // import { ContactPage } from './features/contact/pages/contact-page/contact-page';
 
@@ -24,7 +24,7 @@ export const routes: Routes = [
       },
       { path: 'portfolio', component: PortfolioPage },
       // { path: 'services', component: ServicesPage },
-      // { path: 'blog', component: BlogPage },
+      { path: 'blog', component: BlogPageComponent },
       // { path: 'resume', component: ResumePage },
       // { path: 'contact', component: ContactPage },
     ],
