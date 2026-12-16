@@ -8,9 +8,8 @@
 |----------|-------|
 | **Project** | Project NOVA |
 | **Project ID** | BBT-NOVA-001 |
-| **Document Code** | DOC-INDEX |
 | **Document** | Documentation Index |
-| **Version** | 1.2 |
+| **Version** | 1.3 |
 | **Status** | Active |
 | **Author** | José Carlos |
 | **Company** | BridgeByte Technologies |
@@ -80,6 +79,7 @@ Sprint planning and execution.
 
 - `SPR-001` Sprint 01 *(Completed)*
 - `SPR-002` Sprint 02 *(Completed)*
+- `SPR-003` Sprint 03 *(Completed)*
 - Sprint Retrospectives *(Tracked within Sprint documents)*
 
 ---
@@ -245,7 +245,7 @@ Every official document should include:
 
 ### Current Phase
 
-**Release v0.4.0-alpha – About Experience (Completed) / Preparing v0.5.0-beta – Portfolio Experience**
+**Release v0.5.0-beta – Portfolio Experience (Completed) / Preparing v0.6.0-beta – Technical Blog**
 
 ### Current Status
 
@@ -253,7 +253,6 @@ Every official document should include:
 
 ### Next Documents
 
-- `02-sprints/SPR-003-sprint-03.md`
 - `04-architecture/ARC-001-architecture-overview.md`
 - `04-architecture/ADR-001-use-angular-ssg.md`
 - `05-design-system/DS-001-design-tokens.md`
@@ -282,3 +281,4 @@ Every significant decision, architectural change, feature implementation, or pro
 | 1.0 | July 2026 | Initial Documentation Index created. | José Carlos |
 | 1.1 | December 9, 2026 | Updated index with actual folder statuses (`Active` vs `Planned`), document codes (`STD-001`–`STD-007`, `TMP-001`–`TMP-008`, `BRAND-001`), current project phase, and Revision History. | José Carlos |
 | 1.2 | December 15, 2026 | Marked `SPR-002` (`About Experience`) as Completed, updated current release phase to `v0.4.0-alpha` completed / preparing `v0.5.0-beta`, and added `SPR-003` to Next Documents. | José Carlos |
+| 1.3 | December 15, 2026 | Marked `SPR-003` (`Portfolio Experience`) as Completed and updated current phase to `v0.5.0-beta` completed / preparing `v0.6.0-beta`. | José Carlos |
