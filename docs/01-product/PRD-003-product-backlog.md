@@ -10,14 +10,14 @@
 | **Project ID** | BBT-NOVA-001 |
 | **Document Code** | PRD-003 |
 | **Document** | Product Backlog |
-| **Version** | 1.6 |
+| **Version** | 1.7 |
 | **Status** | Active |
 | **Author** | José Carlos |
 | **Company** | BridgeByte Technologies |
 | **Framework** | BridgeByte Engineering Framework (BBEF) |
 | **Related Documents** | PRD-001 Product Vision, PRD-002 Product Roadmap, SPR-001 Sprint 01, SPR-002 Sprint 02, SPR-003 Sprint 03, SPR-004 Sprint 04 |
 | **Created** | July 2026 |
-| **Last Updated** | December 15, 2026 |
+| **Last Updated** | December 16, 2026 |
 
 ---
 
@@ -70,13 +70,13 @@ Definition of Done
 | EP-003 | Home Experience | v0.3.0-alpha | ✅ Completed |
 | EP-004 | About | v0.4.0-alpha | ✅ Completed |
 | EP-005 | Portfolio | v0.5.0-beta | ✅ Completed |
-| EP-006 | Technical Blog | v0.6.0-beta | 🔄 In Progress |
+| EP-006 | Technical Blog | v0.6.0-beta | ✅ Completed |
 | EP-007 | Services | v0.7.0-beta | ⏳ Planned |
 | EP-008 | Resume | v0.8.0-beta | ⏳ Planned |
 | EP-009 | Contact | v0.9.0-rc | ⏳ Planned |
 | EP-010 | Production Release | v1.0.0 | ⏳ Planned |
 
-**Status Note:** EP-001 through EP-005 have been completed, delivering the repository foundation, Angular 21 SSG platform, NOVA design system, Home Experience, About Experience (`/about`), and Portfolio Experience (`/portfolio` under `v0.5.0-beta`). EP-006 (`Technical Blog`) is now active under Sprint 04 (`SPR-004`) targeting `v0.6.0-beta`.
+**Status Note:** EP-001 through EP-006 have been completed, delivering the repository foundation, Angular 21 SSG platform, NOVA design system, Home Experience, About Experience (`/about`), Portfolio Experience (`/portfolio` under `v0.5.0-beta`), and Technical Blog (`/blog` under `v0.6.0-beta`).
 
 ---
 
@@ -358,7 +358,7 @@ The objective of this Epic is to deliver a curated, filterable, and searchable P
 
 # 📰 EP-006 Technical Blog
 
-**Status:** In Progress
+**Status:** Completed
 
 **Target Release:** v0.6.0-beta
 
@@ -370,16 +370,16 @@ The objective of this Epic is to deliver a structured, filterable, and readable 
 
 | ID | User Story | Priority | Status |
 |----|------------|----------|--------|
-| US-028 | Browse curated technical articles with summaries, reading time, publication date, and topic tags | 🔴 High | 🔄 In Progress |
-| US-029 | Filter articles by category and search by keyword or tag using Angular Signals | 🔴 High | ⏳ Planned |
-| US-030 | Read full technical article content with structured sections and clear navigation | 🔴 High | ⏳ Planned |
-| US-031 | Support Light/Dark NOVA themes, route SEO/Open Graph tags, and clean Angular SSG prerendering | 🔴 High | ⏳ Planned |
+| US-028 | Browse curated technical articles with summaries, reading time, publication date, and topic tags | 🔴 High | ✅ Completed |
+| US-029 | Filter articles by category and search by keyword or tag using Angular Signals | 🔴 High | ✅ Completed |
+| US-030 | Read full technical article content with structured sections and clear navigation | 🔴 High | ✅ Completed |
+| US-031 | Support Light/Dark NOVA themes, route SEO/Open Graph tags, and clean Angular SSG prerendering | 🔴 High | ✅ Completed |
 
-## Planned Features
+### Implemented Features
 
 - Blog Listing & Hero (`blog-hero`, `blog-grid`)
 - Category & Keyword/Tag Filters (`blog-filters`)
-- Article Reader View
+- Article Reader View (`blog-article-modal`)
 - Blog Closing CTA (`blog-cta`)
 
 ---
@@ -524,6 +524,7 @@ The following rules apply:
 | 1.4 | December 15, 2026 | Marked EP-004 (`About`) and Sprint 02 user stories (`US-013`–`US-017`) as Completed and added `SPR-002` reference. | José Carlos |
 | 1.5 | December 15, 2026 | Marked EP-005 (`Portfolio`) and `FE-009` stories (`US-023`–`US-027`) as Completed under `SPR-003` (`v0.5.0-beta`) and linked `SPR-003`. | José Carlos |
 | 1.6 | December 15, 2026 | Marked EP-006 (`Technical Blog`) as In Progress under `SPR-004` (`v0.6.0-beta`), added `FE-010` stories (`US-028`–`US-031`), and linked `SPR-004`. | José Carlos |
+| 1.7 | December 16, 2026 | Marked EP-006 (`Technical Blog`) and `FE-010` stories (`US-028`–`US-031`) as Completed under `SPR-004` (`v0.6.0-beta`). | José Carlos |
 
 ---
 
