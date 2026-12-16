@@ -24,7 +24,7 @@ export const routes: Routes = [
       },
       { path: 'portfolio', component: PortfolioPage },
       // { path: 'services', component: ServicesPage },
-      // { path: 'blog', component: BlogPage },
+      { path: 'blog', component: BlogPageComponent },
       // { path: 'resume', component: ResumePage },
       // { path: 'contact', component: ContactPage },
     ],
