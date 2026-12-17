@@ -1,5 +1,5 @@
 import { ChangeDetectionStrategy, Component, input } from '@angular/core';
-import { ResumeExperienceItem } from '../../model/resume.model';
+import { ResumeExperienceItem } from '../../models/resume.model';
 
 @Component({
   selector: 'app-resume-experience',

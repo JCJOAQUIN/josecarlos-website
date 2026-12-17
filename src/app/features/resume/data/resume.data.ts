@@ -5,7 +5,7 @@ import {
   ResumeExperienceItem,
   ResumeHeroContent,
   ResumeSkillGroup,
-} from '../model/resume.model';
+} from '../models/resume.model';
 
 export const RESUME_HERO_CONTENT: ResumeHeroContent = {
   eyebrow: 'Currículum y Credenciales · Project NOVA',
