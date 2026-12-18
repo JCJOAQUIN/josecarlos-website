@@ -9,13 +9,13 @@
 | **Project** | Project NOVA |
 | **Project ID** | BBT-NOVA-001 |
 | **Document** | Documentation Index |
-| **Version** | 1.6 |
+| **Version** | 1.7 |
 | **Status** | Active |
 | **Author** | José Carlos |
 | **Company** | BridgeByte Technologies |
 | **Framework** | BridgeByte Engineering Framework (BBEF) |
 | **Created** | July 2026 |
-| **Last Updated** | December 17, 2026 |
+| **Last Updated** | December 18, 2026 |
 
 ---
 
@@ -82,6 +82,7 @@ Sprint planning and execution.
 - `SPR-003` Sprint 03 *(Completed)*
 - `SPR-004` Sprint 04 *(Completed)*
 - `SPR-005` Sprint 05 *(Completed)*
+- `SPR-006` Sprint 06 *(Completed)*
 - Sprint Retrospectives *(Tracked within Sprint documents)*
 
 ---
@@ -247,7 +248,7 @@ Every official document should include:
 
 ### Current Phase
 
-**Release v0.7.0-beta – Services (Completed) / Preparing v0.8.0-beta – Resume**
+**Release v0.8.0-beta – Resume (Completed) / Preparing v0.9.0-rc – Contact**
 
 ### Current Status
 
@@ -255,7 +256,7 @@ Every official document should include:
 
 ### Next Documents
 
-- `02-sprints/SPR-006-sprint-06.md`
+- `02-sprints/SPR-007-sprint-07.md`
 - `04-architecture/ARC-001-architecture-overview.md`
 - `04-architecture/ADR-001-use-angular-ssg.md`
 
@@ -287,3 +288,4 @@ Every significant decision, architectural change, feature implementation, or pro
 | 1.4 | December 15, 2026 | Added `SPR-004` (`Technical Blog`) as In Progress and updated active phase to `v0.6.0-beta`. | José Carlos |
 | 1.5 | December 16, 2026 | Marked `SPR-004` (`Technical Blog`) as Completed and updated current phase to `v0.6.0-beta` completed / preparing `v0.7.0-beta`. | José Carlos |
 | 1.6 | December 17, 2026 | Marked `SPR-005` (`Services`) as Completed and updated current phase to `v0.7.0-beta` completed / preparing `v0.8.0-beta`. | José Carlos |
+| 1.7 | December 18, 2026 | Marked `SPR-006` (`Resume`) as Completed and updated current phase to `v0.8.0-beta` completed / preparing `v0.9.0-rc`. | José Carlos |

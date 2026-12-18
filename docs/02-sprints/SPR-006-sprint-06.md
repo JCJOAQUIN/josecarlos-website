@@ -10,14 +10,14 @@
 | **Project ID** | BBT-NOVA-001 |
 | **Document Code** | SPR-006 |
 | **Document** | Sprint 06 |
-| **Version** | 1.0 |
-| **Status** | In Progress |
+| **Version** | 1.1 |
+| **Status** | Completed |
 | **Author** | José Carlos |
 | **Company** | BridgeByte Technologies |
 | **Framework** | BridgeByte Engineering Framework (BBEF) |
 | **Related Documents** | GOV-002 Master Document, PRD-002 Product Roadmap, PRD-003 Product Backlog, PRD-004 Release Plan, BRAND-001 Visual Identity, SPR-005 Sprint 05, STD-004 Git Standard, STD-007 Coding Standard |
 | **Created** | December 17, 2026 |
-| **Last Updated** | December 17, 2026 |
+| **Last Updated** | December 18, 2026 |
 
 ---
 
@@ -29,15 +29,15 @@
 | **Sprint Name** | Resume & Credentials (`EP-008`) |
 | **Target Release** | `v0.8.0-beta` |
 | **Branch** | `feature/sprint-06-resume` |
-| **Status** | In Progress |
+| **Status** | Completed |
 | **Start Date** | December 17, 2026 |
-| **Target End Date** | December 18, 2026 |
+| **End Date** | December 18, 2026 |
 
 ---
 
 # 🏁 Sprint Goal
 
-Deliver a structured, recruiter- and client-ready **Resume & Credentials Experience** (`/resume`) presenting **José Carlos Joaquín Vázquez's** engineering experience, technical stack, academic education, certifications, and CV access/download option under the NOVA Design System (`BRAND-001`) and Angular 21 SSG.
+Deliver a structured, recruiter- and client-ready **Resume & Credentials Experience** (`/resume`) presenting **José Carlos Joaquín Vázquez's** engineering experience, technical stack, academic education, certifications, courses with verifiable credentials, and CV access/download option under the NOVA Design System (`BRAND-001`) and Angular 21 SSG.
 
 ---
 
@@ -47,10 +47,10 @@ Deliver a structured, recruiter- and client-ready **Resume & Credentials Experie
 
 | Story ID | Epic | User Story | Priority | Status |
 |----------|------|------------|----------|--------|
-| **US-036** | EP-008 | As a hiring manager, tech lead, or prospective client, I want to review a clear summary of professional experience, key roles, and engineering highlights so that I can quickly evaluate relevant background. | High | 🔄 In Progress |
-| **US-037** | EP-008 | As a visitor reviewing technical qualifications, I want to inspect organized skills, academic education, and certifications so that I can verify formal training and core capabilities. | High | ⏳ Planned |
-| **US-038** | EP-008 | As a recruiter or collaborator, I want a clear option to download or access the CV / resume resource and navigate to `/portfolio` or `/contact` so that I can follow up easily. | High | ⏳ Planned |
-| **US-039** | EP-008 | As a user on any device or theme mode, I want `/resume` to render cleanly in Light and Dark themes, expose route SEO/Open Graph metadata, and prerender via Angular SSG (`npm run build`). | High | ⏳ Planned |
+| **US-036** | EP-008 | As a hiring manager, tech lead, or prospective client, I want to review a clear summary of professional experience, key roles, and engineering highlights so that I can quickly evaluate relevant background. | High | ✅ Done |
+| **US-037** | EP-008 | As a visitor reviewing technical qualifications, I want to inspect organized skills, academic education, certifications, and verifiable courses so that I can verify formal training and core capabilities. | High | ✅ Done |
+| **US-038** | EP-008 | As a recruiter or collaborator, I want a clear option to download or access the CV / resume resource and navigate to `/portfolio` or `/contact` so that I can follow up easily. | High | ✅ Done |
+| **US-039** | EP-008 | As a user on any device or theme mode, I want `/resume` to render cleanly in Light and Dark themes, expose route SEO/Open Graph metadata, and prerender via Angular SSG (`npm run build`). | High | ✅ Done |
 
 ## Out of Scope
 
@@ -64,14 +64,22 @@ Deliver a structured, recruiter- and client-ready **Resume & Credentials Experie
 
 | Task ID | Story | Description | Area | Status |
 |---------|-------|-------------|------|--------|
-| **TSK-06-01** | US-036, US-037 | Define typed resume domain models (`ResumeHeroContent`, `ExperienceItem`, `EducationItem`, `CertificationItem`, `SkillGroup`, `ResumeCvAction`) in `src/app/features/resume/models/resume.model.ts`. | Architecture | ⏳ Planned |
-| **TSK-06-02** | US-036, US-037, US-038 | Create structured resume dataset (`resume.data.ts`) with verified experience, core stack (.NET/C#, SQL Server, Python ETL, Angular, PHP/Laravel), education, certifications, and CV action metadata. | Data / Content | ⏳ Planned |
-| **TSK-06-03** | US-036, US-038 | Build **Resume Hero & CV Actions** (`resume-hero`) presenting professional summary, key highlights, and CV download/view + navigation actions. | UI / Feature | ⏳ Planned |
-| **TSK-06-04** | US-036 | Build **Experience Timeline** (`resume-experience`) displaying roles, periods, responsibilities, and measurable engineering highlights. | UI / Feature | ⏳ Planned |
-| **TSK-06-05** | US-037 | Build **Skills, Education & Credentials** (`resume-credentials`) grouping technical skills, academic background, and certifications cleanly. | UI / Feature | ⏳ Planned |
-| **TSK-06-06** | US-038 | Add **Resume Closing CTA** (`resume-cta`) guiding visitors to `/contact` or `/portfolio`. | UX / Navigation | ⏳ Planned |
-| **TSK-07** | US-039 | Assemble `resume-page`, configure route SEO/Open Graph metadata (`Title`, `Meta`), verify `/resume` routing, and validate `npm run build` SSG prerendering with `afterNextRender`. | SSG / SEO | ⏳ Planned |
-| **TSK-06-08** | All | Update `SPR-006`, `PRD-003`, and `docs/README.md` upon completion before merging `feature/sprint-06-resume` into `develop` and tagging `v0.8.0-beta`. | Documentation | ⏳ Planned |
+| **TSK-06-01** | US-036, US-037 | Define typed resume domain models (`ResumeHeroContent`, `ResumeExperienceItem`, `ResumeEducationItem`, `ResumeCertificationItem`, `ResumeCourseItem`, `ResumeSkillGroup`, `ResumeCvAction`, `CertificatePreviewItem`) in `src/app/features/resume/models/resume.model.ts`. | Architecture | ✅ Done |
+| **TSK-06-02** | US-036, US-037, US-038 | Create structured resume dataset (`resume.data.ts`) with verified experience, grouped skills (`PHP / Laravel` under Backend), education, ELASH II B1 certification metadata, completed/in-progress courses, and CV action metadata. | Data / Content | ✅ Done |
+| **TSK-06-03** | US-036, US-038 | Build **Resume Hero & CV Actions** (`resume-hero`) presenting professional summary, key highlights, and CV download/view + navigation actions. | UI / Feature | ✅ Done |
+| **TSK-06-04** | US-036 | Build **Experience Timeline** (`resume-experience`) displaying roles, periods, responsibilities, and measurable engineering highlights. | UI / Feature | ✅ Done |
+| **TSK-06-05** | US-037 | Build **Skills, Education & Credentials** (`resume-credentials`) with grouped skills, education, certifications, courses (`completed` / `in-progress`), and a shared Signal-driven certificate preview modal. | UI / Feature | ✅ Done |
+| **TSK-06-06** | US-038 | Add **Resume Closing CTA** (`resume-cta`) guiding visitors to `/contact` or `/portfolio`. | UX / Navigation | ✅ Done |
+| **TSK-06-07** | US-039 | Assemble `resume-page`, configure route SEO/Open Graph metadata (`Title`, `Meta`), verify `/resume` routing, store WebP certificates under `src/assets/certificates/`, and validate `npm run build` SSG prerendering with `afterNextRender`. | SSG / SEO | ✅ Done |
+| **TSK-06-08** | All | Update `SPR-006`, `PRD-003`, and `README.md` indexes upon completion before merging `feature/sprint-06-resume` into `develop` and tagging `v0.8.0-beta`. | Documentation | ✅ Done |
+
+---
+
+# 📦 Deliverables & Verification Notes
+
+- **Credentials & Assets:** Added 7 completed course constancias (Fundación Carlos Slim, freeCodeCamp, Código Facilito, Udemy) plus ELASH II B1 certification support using `.webp` assets stored in `src/assets/certificates/`, verification folios/codes, and external verification URLs.
+- **In-Progress Tracking:** Registered *Foundational C# with Microsoft Certification* (freeCodeCamp & Microsoft Learn) and *Fundamentos de Python 1* (Cisco Networking Academy & Python Institute) with `in-progress` status for follow-up in future sprints.
+- **Release Readiness:** Feature work pushed on `feature/sprint-06-resume`; ready for merge into `develop` and release tag `v0.8.0-beta`.
 
 ---
 
@@ -86,11 +94,11 @@ Deliver a structured, recruiter- and client-ready **Resume & Credentials Experie
 
 # ✅ Definition of Done (DoD)
 
-- [ ] Core feature user stories (`US-036` – `US-039`) and implementation tasks (`TSK-06-01` – `TSK-06-07`) are implemented.
-- [ ] Experience items, skills, education, certifications, CV download action, and navigation CTAs render cleanly across mobile, tablet, and desktop viewports in Light and Dark modes.
-- [ ] `npm run build` completes cleanly for browser and server bundles without SSR/SSG runtime errors.
-- [ ] Code adheres to `STD-007 Coding Standard` and commits follow `STD-004 Git Standard`.
-- [ ] Documentation (`SPR-006`, `PRD-003`, `docs/README.md`) is finalized prior to merging `feature/sprint-06-resume` into `develop` and tagging `v0.8.0-beta`.
+- [x] Core feature user stories (`US-036` – `US-039`) and implementation tasks (`TSK-06-01` – `TSK-06-07`) are implemented.
+- [x] Experience items, skills, education, certifications, courses, modal previews, CV download action, and navigation CTAs render cleanly across mobile, tablet, and desktop viewports in Light and Dark modes.
+- [x] `npm run build` completes cleanly for browser and server bundles without SSR/SSG runtime errors.
+- [x] Code adheres to `STD-007 Coding Standard` and commits follow `STD-004 Git Standard`.
+- [x] Documentation (`SPR-006`, `PRD-003`, `README.md`) is finalized prior to merging `feature/sprint-06-resume` into `develop` and tagging `v0.8.0-beta`.
 
 ---
 
@@ -99,6 +107,7 @@ Deliver a structured, recruiter- and client-ready **Resume & Credentials Experie
 | Version | Date | Description | Author |
 |---------|------|-------------|--------|
 | 1.0 | December 17, 2026 | Initial Sprint 06 plan created for EP-008 Resume & Credentials (`v0.8.0-beta`). | José Carlos |
+| 1.1 | December 18, 2026 | Marked EP-008 tasks and stories complete, fixed TSK-06-07 numbering, added credentials/assets notes, and prepared sprint closure for `v0.8.0-beta`. | José Carlos |
 
 ---
 
