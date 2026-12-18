@@ -6,7 +6,7 @@ import { PortfolioPage } from './features/portfolio/pages/portfolio-page/portfol
 import { ServicesPageComponent } from './features/services/pages/services-page/services-page';
 import { AboutPage } from './features/about/pages/about-page/about-page';
 import { BlogPageComponent } from './features/blog/pages/blog-page/blog-page';
-// import { ResumePage } from './features/resume/pages/resume-page/resume-page';
+import { ResumePageComponent } from './features/resume/pages/resume-page/resume-page';
 // import { ContactPage } from './features/contact/pages/contact-page/contact-page';
 
 export const routes: Routes = [
@@ -25,7 +25,7 @@ export const routes: Routes = [
       { path: 'portfolio', component: PortfolioPage },
       { path: 'services', component: ServicesPageComponent },
       { path: 'blog', component: BlogPageComponent },
-      // { path: 'resume', component: ResumePage },
+      { path: 'resume', component: ResumePageComponent },
       // { path: 'contact', component: ContactPage },
     ],
   },

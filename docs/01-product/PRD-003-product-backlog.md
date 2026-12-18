@@ -10,14 +10,14 @@
 | **Project ID** | BBT-NOVA-001 |
 | **Document Code** | PRD-003 |
 | **Document** | Product Backlog |
-| **Version** | 1.8 |
+| **Version** | 1.9 |
 | **Status** | Active |
 | **Author** | José Carlos |
 | **Company** | BridgeByte Technologies |
 | **Framework** | BridgeByte Engineering Framework (BBEF) |
-| **Related Documents** | PRD-001 Product Vision, PRD-002 Product Roadmap, SPR-001 Sprint 01, SPR-002 Sprint 02, SPR-003 Sprint 03, SPR-004 Sprint 04, SPR-005 Sprint 05 |
+| **Related Documents** | PRD-001 Product Vision, PRD-002 Product Roadmap, SPR-001 Sprint 01, SPR-002 Sprint 02, SPR-003 Sprint 03, SPR-004 Sprint 04, SPR-005 Sprint 05, SPR-006 Sprint 06 |
 | **Created** | July 2026 |
-| **Last Updated** | December 17, 2026 |
+| **Last Updated** | December 18, 2026 |
 
 ---
 
@@ -72,11 +72,11 @@ Definition of Done
 | EP-005 | Portfolio | v0.5.0-beta | ✅ Completed |
 | EP-006 | Technical Blog | v0.6.0-beta | ✅ Completed |
 | EP-007 | Services | v0.7.0-beta | ✅ Completed |
-| EP-008 | Resume | v0.8.0-beta | ⏳ Planned |
+| EP-008 | Resume | v0.8.0-beta | ✅ Completed |
 | EP-009 | Contact | v0.9.0-rc | ⏳ Planned |
 | EP-010 | Production Release | v1.0.0 | ⏳ Planned |
 
-**Status Note:** EP-001 through EP-007 have been completed, delivering the repository foundation, Angular 21 SSG platform, NOVA design system, Home Experience, About Experience (`/about`), Portfolio Experience (`/portfolio` under `v0.5.0-beta`), Technical Blog (`/blog` under `v0.6.0-beta`), and Services Experience (`/services` under `v0.7.0-beta`).
+**Status Note:** EP-001 through EP-008 have been completed, delivering the repository foundation, Angular 21 SSG platform, NOVA design system, Home Experience, About Experience (`/about`), Portfolio Experience (`/portfolio` under `v0.5.0-beta`), Technical Blog (`/blog` under `v0.6.0-beta`), Services Experience (`/services` under `v0.7.0-beta`), and Resume & Credentials Experience (`/resume` under `v0.8.0-beta`).
 
 ---
 
@@ -414,16 +414,29 @@ The objective of this Epic is to deliver a clear, structured, and conversion-foc
 
 # 📄 EP-008 Resume
 
-**Status:** Planned
+**Status:** Completed
 
 **Target Release:** v0.8.0-beta
 
-## Planned Features
+## Feature Overview
 
-- Experience
-- Skills
-- Education
-- Download CV
+The objective of this Epic is to deliver a structured, recruiter- and client-ready Resume & Credentials Experience (`/resume`) presenting José Carlos Joaquín Vázquez's engineering experience, grouped technical skills (`PHP / Laravel` under Backend), academic education, formal certifications (ELASH II B1), completed/in-progress courses, a shared Signal-driven certificate preview modal, and CV download/navigation actions under the NOVA Design System (`BRAND-001`) and Angular 21 SSG.
+
+### FE-012 Resume & Credentials Experience Page
+
+| ID | User Story | Priority | Status |
+|----|------------|----------|--------|
+| US-036 | Review a clear summary of professional experience, key roles, and measurable engineering highlights | 🔴 High | ✅ Completed |
+| US-037 | Inspect organized technical skills, academic education, certifications, and courses with verification folios, external URLs, and `in-progress` status badges | 🔴 High | ✅ Completed |
+| US-038 | Download or access the CV resource, preview `.webp` certificates in a shared modal, and navigate to `/portfolio` or `/contact` | 🔴 High | ✅ Completed |
+| US-039 | Ensure Light/Dark NOVA themes, route SEO/Open Graph metadata, and Angular SSG prerendering (`npm run build`) | 🔴 High | ✅ Completed |
+
+### Implemented Features
+
+- Resume Hero & CV Actions (`resume-hero`)
+- Experience Timeline (`resume-experience`)
+- Skills, Education, Certifications & Courses (`resume-credentials`) with shared certificate preview modal (`CertificatePreviewItem`, `.webp` assets in `src/assets/certificates/`)
+- Closing CTA (`resume-cta`)
 
 ---
 
@@ -513,6 +526,7 @@ The following rules apply:
 - SPR-003 Sprint 03
 - SPR-004 Sprint 04
 - SPR-005 Sprint 05
+- SPR-006 Sprint 06
 
 ## Standards
 
@@ -539,6 +553,7 @@ The following rules apply:
 | 1.6 | December 15, 2026 | Marked EP-006 (`Technical Blog`) as In Progress under `SPR-004` (`v0.6.0-beta`), added `FE-010` stories (`US-028`–`US-031`), and linked `SPR-004`. | José Carlos |
 | 1.7 | December 16, 2026 | Marked EP-006 (`Technical Blog`) and `FE-010` stories (`US-028`–`US-031`) as Completed under `SPR-004` (`v0.6.0-beta`). | José Carlos |
 | 1.8 | December 17, 2026 | Marked EP-007 (`Services`) and `FE-011` stories (`US-032`–`US-035`) as Completed under `SPR-005` (`v0.7.0-beta`) and linked `SPR-005`. | José Carlos |
+| 1.9 | December 18, 2026 | Marked EP-008 (`Resume`) and `FE-012` stories (`US-036`–`US-039`) as Completed under `SPR-006` (`v0.8.0-beta`), documented credential modal/assets metadata, and linked `SPR-006`. | José Carlos |
 
 ---
 
