@@ -52,6 +52,10 @@ export interface ResumeCertificationItem {
   title: string;
   issuer: string;
   detail?: string;
+  yearOrPeriod?: string;
+  credentialCode?: string;
+  certificateImage?: string;
+  credentialUrl?: string;
 }
 
 export interface ResumeCtaContent {
@@ -61,4 +65,19 @@ export interface ResumeCtaContent {
   primaryRoute: string;
   secondaryLabel: string;
   secondaryRoute: string;
+}
+
+export type CourseStatus = 'completed' | 'in-progress';
+
+export interface ResumeCourseItem {
+  id: string;
+  title: string;
+  issuer: string;
+  yearOrPeriod: string;
+  hours?: string;
+  status?: CourseStatus;
+  credentialCode?: string;
+  certificateImage?: string;
+  credentialUrl?: string;
+  summary?: string;
 }
