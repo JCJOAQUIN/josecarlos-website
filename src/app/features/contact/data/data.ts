@@ -9,7 +9,7 @@ export const CONTACT_HERO_DATA: ContactHeroContent = {
   title: 'Hablemos sobre tu próximo proyecto o vacante',
   subtitle:
     'Desarrollo full-stack, arquitectura backend en .NET / C#, automatización ETL con Python y SQL Server o aplicaciones web con Angular SSG.',
-  availability: 'Disponible para proyectos, consultoría técnica y oportunidades remotas o híbridas.',
+  availability: 'Disponible para proyectos, consultoría técnica y oportunidades laborales.',
 };
 
 export const CONTACT_CHANNELS_DATA: ContactChannelItem[] = [
