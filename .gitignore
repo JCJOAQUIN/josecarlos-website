@@ -79,3 +79,6 @@ Desktop.ini
 # Optional IDE settings
 .vscode/*.code-workspace
 
+# Environments con llaves locales / producción
+src/environments/environment.development.ts
+src/environments/environment.ts
