@@ -1,0 +1,26 @@
+<section class="pb-16 pt-8" aria-labelledby="contact-cta-title">
+  <div
+    class="rounded-2xl border border-nova-border bg-nova-surface p-8 text-center sm:p-10"
+  >
+    <h2 id="contact-cta-title" class="font-display text-2xl font-bold text-nova-title">
+      {{ content().title }}
+    </h2>
+    <p class="mx-auto mt-2 max-w-xl text-sm text-nova-secondary sm:text-base">
+      {{ content().description }}
+    </p>
+    <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
+      <a
+        [routerLink]="content().primaryRoute"
+        class="inline-flex items-center justify-center rounded-lg bg-nova-primary px-5 py-2.5 text-sm font-medium text-white transition hover:opacity-90"
+      >
+        {{ content().primaryLabel }}
+      </a>
+      <a
+        [routerLink]="content().secondaryRoute"
+        class="inline-flex items-center justify-center rounded-lg border border-nova-border bg-nova-card px-5 py-2.5 text-sm font-medium text-nova-title transition hover:border-nova-primary hover:text-nova-primary"
+      >
+        {{ content().secondaryLabel }}
+      </a>
+    </div>
+  </div>
+</section>

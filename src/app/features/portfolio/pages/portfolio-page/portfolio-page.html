@@ -1,0 +1,26 @@
+<app-portfolio-hero [content]="heroContent" />
+
+<section class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
+  <app-portfolio-filters
+    [categories]="categories"
+    [selectedCategory]="selectedCategory()"
+    [searchQuery]="searchQuery()"
+    [resultsCount]="filteredProjects().length"
+    (categoryChange)="onCategoryChange($event)"
+    (searchChange)="onSearchChange($event)"
+    (resetFilters)="resetFilters()"
+  />
+
+  <app-portfolio-grid
+    [projects]="filteredProjects()"
+    (selectProject)="openProjectDetail($event)"
+    (clearFilters)="resetFilters()"
+  />
+</section>
+
+<app-portfolio-cta [content]="ctaContent" />
+
+<app-portfolio-detail-modal
+  [project]="selectedProject()"
+  (closeModal)="closeProjectDetail()"
+/>

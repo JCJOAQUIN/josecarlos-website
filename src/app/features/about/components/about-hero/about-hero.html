@@ -1,0 +1,64 @@
+<section class="border-b border-nova-border bg-nova-background py-12 sm:py-8">
+  <div class="mx-auto max-w-6xl px-6">
+    <div class="grid gap-12 lg:grid-cols-12 lg:items-start">
+      <!-- Columna principal: narrativa y bio -->
+      <div class="lg:col-span-7">
+        <span
+          class="inline-flex items-center gap-2 rounded-nova-badge border border-nova-border bg-nova-card px-3.5 py-1 text-xs font-medium tracking-wide text-nova-secondary"
+        >
+          <span class="h-1.5 w-1.5 rounded-full bg-nova-secondary"></span>
+          {{ content().badge }}
+        </span>
+
+        <h1 class="mt-6 font-heading text-3xl font-bold tracking-tight text-nova-title sm:text-4xl lg:text-5xl">
+          {{ content().title }}
+          <span class="text-nova-secondary">{{ content().highlight }}</span>
+        </h1>
+
+        <p class="mt-6 text-lg font-medium leading-relaxed text-nova-title">
+          {{ content().lead }}
+        </p>
+
+        <div class="mt-6 space-y-4 text-base leading-relaxed text-nova-text">
+          @for (paragraph of content().paragraphs; track paragraph) {
+            <p>{{ paragraph }}</p>
+          }
+        </div>
+
+        <div class="mt-8 flex flex-wrap items-center gap-4 text-sm text-nova-text">
+          <span
+            class="inline-flex items-center gap-2 rounded-nova-btn border border-nova-border bg-nova-surface px-3 py-1.5 font-medium text-nova-title shadow-nova-card"
+          >
+            <span class="h-2 w-2 rounded-full bg-emerald-500"></span>
+            {{ content().availability }}
+          </span>
+          <span>{{ content().location }}</span>
+        </div>
+      </div>
+
+      <!-- Columna lateral: ficha técnica de especialización -->
+      <aside class="lg:col-span-5">
+        <div
+          class="rounded-nova-card border border-nova-border bg-nova-surface p-6 shadow-nova-card sm:p-8"
+        >
+          <h2 class="font-heading text-sm font-semibold uppercase tracking-wider text-nova-secondary">
+            Especialización Técnica
+          </h2>
+
+          <dl class="mt-6 divide-y divide-nova-border">
+            @for (area of content().focusAreas; track area.label) {
+              <div class="py-4 first:pt-0 last:pb-0">
+                <dt class="text-xs font-semibold uppercase tracking-wide text-nova-text">
+                  {{ area.label }}
+                </dt>
+                <dd class="mt-1.5 text-sm font-medium leading-relaxed text-nova-title">
+                  {{ area.value }}
+                </dd>
+              </div>
+            }
+          </dl>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>

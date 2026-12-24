@@ -1,0 +1,47 @@
+<aside
+  class="rounded-2xl border border-nova-border bg-nova-card p-6 shadow-sm sm:p-8"
+  aria-labelledby="contact-channels-title"
+>
+  <h2 id="contact-channels-title" class="font-display text-xl font-semibold text-nova-title">
+    Canales directos
+  </h2>
+  <p class="mt-1 text-sm text-nova-secondary">
+    Si prefieres escribirme directamente o revisar mi perfil profesional.
+  </p>
+
+  <ul class="mt-6 space-y-4">
+    @for (item of channels(); track item.id) {
+      <li
+        class="flex flex-col gap-3 rounded-xl border border-nova-border bg-nova-surface p-4 sm:flex-row sm:items-center sm:justify-between"
+      >
+        <div class="min-w-0">
+          <p class="text-xs font-medium uppercase tracking-wider text-nova-secondary">
+            {{ item.label }}
+          </p>
+          <a
+            [href]="item.href"
+            [attr.target]="item.external ? '_blank' : null"
+            [attr.rel]="item.external ? 'noopener noreferrer' : null"
+            class="mt-0.5 block truncate text-sm font-medium text-nova-title transition hover:text-nova-primary"
+          >
+            {{ item.value }}
+          </a>
+        </div>
+
+        @if (item.copyable) {
+          <button
+            type="button"
+            (click)="copyValue(item)"
+            class="shrink-0 cursor-pointer rounded-lg border border-nova-border bg-nova-card px-3 py-1.5 text-xs font-medium text-nova-text transition hover:border-nova-primary hover:text-nova-primary"
+          >
+            @if (copiedId() === item.id) {
+              ¡Copiado!
+            } @else {
+              Copiar
+            }
+          </button>
+        }
+      </li>
+    }
+  </ul>
+</aside>

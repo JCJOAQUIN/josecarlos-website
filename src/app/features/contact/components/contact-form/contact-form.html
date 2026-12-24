@@ -1,0 +1,123 @@
+<section
+  class="rounded-2xl border border-nova-border bg-nova-card p-6 shadow-sm sm:p-8"
+  aria-labelledby="contact-form-title"
+>
+  <h2 id="contact-form-title" class="font-display text-xl font-semibold text-nova-title">
+    Envíame un mensaje
+  </h2>
+  <p class="mt-1 text-sm text-nova-secondary">
+    Respondo en menos de 48 horas hábiles.
+  </p>
+
+  <form class="mt-6 space-y-5" [formGroup]="form" (ngSubmit)="onSubmit()" novalidate>
+    <!-- Honeypot anti-spam oculto -->
+    <div class="hidden" aria-hidden="true">
+      <label for="botcheck">No llenar este campo</label>
+      <input id="botcheck" type="checkbox" formControlName="botcheck" tabindex="-1" />
+    </div>
+
+    <div class="grid gap-5 sm:grid-cols-2">
+      <!-- Nombre -->
+      <div>
+        <label for="name" class="block text-sm font-medium text-nova-title">
+          Nombre completo <span class="text-nova-primary">*</span>
+        </label>
+        <input
+          id="name"
+          type="text"
+          formControlName="name"
+          placeholder="Tu nombre"
+          autocomplete="name"
+          class="mt-1.5 w-full rounded-lg border border-nova-border bg-nova-surface px-3.5 py-2.5 text-sm text-nova-text placeholder:text-nova-secondary/70 focus:border-nova-primary focus:outline-none focus:ring-2 focus:ring-nova-primary/25"
+        />
+        @if (isInvalid('name')) {
+          <p class="mt-1 text-xs text-red-500">Ingresa tu nombre (mínimo 2 caracteres).</p>
+        }
+      </div>
+
+      <!-- Correo -->
+      <div>
+        <label for="email" class="block text-sm font-medium text-nova-title">
+          Correo electrónico <span class="text-nova-primary">*</span>
+        </label>
+        <input
+          id="email"
+          type="email"
+          formControlName="email"
+          placeholder="tu@correo.com"
+          autocomplete="email"
+          class="mt-1.5 w-full rounded-lg border border-nova-border bg-nova-surface px-3.5 py-2.5 text-sm text-nova-text placeholder:text-nova-secondary/70 focus:border-nova-primary focus:outline-none focus:ring-2 focus:ring-nova-primary/25"
+        />
+        @if (isInvalid('email')) {
+          <p class="mt-1 text-xs text-red-500">Ingresa un correo electrónico válido.</p>
+        }
+      </div>
+    </div>
+
+    <!-- Tema / Asunto -->
+    <div>
+      <label for="subject" class="block text-sm font-medium text-nova-title">
+        Motivo del contacto <span class="text-nova-primary">*</span>
+      </label>
+      <select
+        id="subject"
+        formControlName="subject"
+        class="mt-1.5 w-full rounded-lg border border-nova-border bg-nova-surface px-3.5 py-2.5 text-sm text-nova-text focus:border-nova-primary focus:outline-none focus:ring-2 focus:ring-nova-primary/25"
+      >
+        @for (topic of topics; track topic) {
+          <option [value]="topic">{{ topic }}</option>
+        }
+      </select>
+    </div>
+
+    <!-- Mensaje -->
+    <div>
+      <label for="message" class="block text-sm font-medium text-nova-title">
+        Mensaje <span class="text-nova-primary">*</span>
+      </label>
+      <textarea
+        id="message"
+        rows="5"
+        formControlName="message"
+        placeholder="Cuéntame brevemente sobre tu proyecto, vacante o consulta..."
+        class="mt-1.5 w-full resize-y rounded-lg border border-nova-border bg-nova-surface px-3.5 py-2.5 text-sm text-nova-text placeholder:text-nova-secondary/70 focus:border-nova-primary focus:outline-none focus:ring-2 focus:ring-nova-primary/25"
+      ></textarea>
+      @if (isInvalid('message')) {
+        <p class="mt-1 text-xs text-red-500">
+          Por favor escribe un mensaje de al menos 15 caracteres.
+        </p>
+      }
+    </div>
+
+    <!-- Estado de envío -->
+    @if (submission.feedbackMessage()) {
+      <div
+        role="status"
+        aria-live="polite"
+        class="rounded-lg border px-4 py-3 text-sm"
+        [class]="
+          submission.status() === 'success'
+            ? 'border-emerald-500/40 bg-emerald-500/10 text-emerald-700 dark:text-emerald-300'
+            : 'border-red-500/40 bg-red-500/10 text-red-700 dark:text-red-300'
+        "
+      >
+        {{ submission.feedbackMessage() }}
+      </div>
+    }
+
+    <!-- Botón -->
+    <div class="flex items-center justify-end gap-3 pt-1">
+      <button
+        type="submit"
+        [disabled]="submission.status() === 'submitting'"
+        class="inline-flex cursor-pointer items-center justify-center rounded-lg bg-nova-primary px-5 py-2.5 text-sm font-medium text-white transition hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-60"
+      >
+        @if (submission.status() === 'submitting') {
+          Enviando...
+        } @else {
+          Enviar mensaje
+        }
+      </button>
+    </div>
+  </form>
+</section>
