@@ -1,4 +1,5 @@
 import { Injectable, signal } from '@angular/core';
+import { environment } from '../../../../environments/environment';
 import {
   ContactInquiryPayload,
   ContactSubmissionResult,
@@ -12,8 +13,8 @@ export interface ContactSubmissionAdapter {
 @Injectable({ providedIn: 'root' })
 export class ContactSubmissionService {
   private readonly endpoint = 'https://api.web3forms.com/submit';
-  // Configura tu access_key de Web3Forms en environment o archivo de configuración del sitio
-  private readonly accessKey = '';
+  // Configuración del access_key de Web3Forms en environment o archivo de configuración del sitio
+  private readonly accessKey = environment.web3FormsAccessKey;
 
   readonly status = signal<ContactSubmissionStatus>('idle');
   readonly feedbackMessage = signal<string>('');
@@ -46,7 +47,7 @@ export class ContactSubmissionService {
           email: payload.email,
           subject: payload.subject,
           message: payload.message,
-          from_name: 'Project NOVA — Contact',
+          from_name: 'Project NOVA — Contacto',
         }),
       });
 

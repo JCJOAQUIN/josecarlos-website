@@ -14,11 +14,11 @@
     <!-- Desktop navigation -->
     <div class="hidden items-center gap-8 md:flex">
       <a routerLink="/" routerLinkActive="text-nova-secondary font-semibold" [routerLinkActiveOptions]="{ exact: true }" class="font-medium text-nova-text transition-colors hover:text-nova-primary">Inicio</a>
-      <a routerLink="/portfolio" routerLinkActive="text-nova-secondary font-semibold" class="font-medium text-nova-text transition-colors hover:text-nova-primary">Portfolio</a>
-      <a routerLink="/services" routerLinkActive="text-nova-secondary font-semibold" class="font-medium text-nova-text transition-colors hover:text-nova-primary">Services</a>
-      <a routerLink="/about" routerLinkActive="text-nova-secondary font-semibold" class="font-medium text-nova-text transition-colors hover:text-nova-primary">About</a>
+      <a routerLink="/portfolio" routerLinkActive="text-nova-secondary font-semibold" class="font-medium text-nova-text transition-colors hover:text-nova-primary">Portafolio</a>
+      <a routerLink="/services" routerLinkActive="text-nova-secondary font-semibold" class="font-medium text-nova-text transition-colors hover:text-nova-primary">Servicios</a>
+      <a routerLink="/about" routerLinkActive="text-nova-secondary font-semibold" class="font-medium text-nova-text transition-colors hover:text-nova-primary">Acerca de</a>
       <a routerLink="/blog" routerLinkActive="text-nova-secondary font-semibold" class="font-medium text-nova-text transition-colors hover:text-nova-primary">Blog</a>
-      <a routerLink="/resume" routerLinkActive="text-nova-secondary font-semibold" class="font-medium text-nova-text transition-colors hover:text-nova-primary">Resume</a>
+      <a routerLink="/resume" routerLinkActive="text-nova-secondary font-semibold" class="font-medium text-nova-text transition-colors hover:text-nova-primary">Currículum</a>
     </div>
 
     <!-- Acciones Derecha (Theme Toggle + CTA + Mobile Trigger) -->
@@ -48,7 +48,7 @@
         routerLink="/contact"
         class="hidden md:inline-flex items-center justify-center px-4 py-2 text-sm font-medium text-white bg-nova-primary hover:bg-nova-primary-hover rounded-(--radius-nova-btn) transition-colors shadow-sm"
       >
-        Contact
+        Contacto
       </a>
 
       <!-- Mobile menu button -->
@@ -77,14 +77,14 @@
   @if (isMenuOpen()) {
     <div id="mobile-menu" class="border-t border-nova-border bg-nova-surface px-6 py-4 md:hidden space-y-2">
       <a routerLink="/" routerLinkActive="text-nova-secondary font-semibold" [routerLinkActiveOptions]="{ exact: true }" (click)="closeMenu()" class="block py-2 font-medium text-nova-text transition-colors hover:text-nova-primary">Inicio</a>
-      <a routerLink="/portfolio" routerLinkActive="text-nova-secondary font-semibold" (click)="closeMenu()" class="block py-2 font-medium text-nova-text transition-colors hover:text-nova-primary">Portfolio</a>
-      <a routerLink="/services" routerLinkActive="text-nova-secondary font-semibold" (click)="closeMenu()" class="block py-2 font-medium text-nova-text transition-colors hover:text-nova-primary">Services</a>
-      <a routerLink="/about" routerLinkActive="text-nova-secondary font-semibold" (click)="closeMenu()" class="block py-2 font-medium text-nova-text transition-colors hover:text-nova-primary">About</a>
+      <a routerLink="/portfolio" routerLinkActive="text-nova-secondary font-semibold" (click)="closeMenu()" class="block py-2 font-medium text-nova-text transition-colors hover:text-nova-primary">Portafolio</a>
+      <a routerLink="/services" routerLinkActive="text-nova-secondary font-semibold" (click)="closeMenu()" class="block py-2 font-medium text-nova-text transition-colors hover:text-nova-primary">Servicios</a>
+      <a routerLink="/about" routerLinkActive="text-nova-secondary font-semibold" (click)="closeMenu()" class="block py-2 font-medium text-nova-text transition-colors hover:text-nova-primary">Acerca de</a>
       <a routerLink="/blog" routerLinkActive="text-nova-secondary font-semibold" (click)="closeMenu()" class="block py-2 font-medium text-nova-text transition-colors hover:text-nova-primary">Blog</a>
-      <a routerLink="/resume" routerLinkActive="text-nova-secondary font-semibold" (click)="closeMenu()" class="block py-2 font-medium text-nova-text transition-colors hover:text-nova-primary">Resume</a>
+      <a routerLink="/resume" routerLinkActive="text-nova-secondary font-semibold" (click)="closeMenu()" class="block py-2 font-medium text-nova-text transition-colors hover:text-nova-primary">Currículum</a>
       <div class="pt-2">
         <a routerLink="/contact" (click)="closeMenu()" class="block text-center w-full px-4 py-2.5 text-sm font-medium text-white bg-nova-primary hover:bg-nova-primary-hover rounded-(--radius-nova-btn) transition-colors">
-          Contact
+          Contacto
         </a>
       </div>
     </div>

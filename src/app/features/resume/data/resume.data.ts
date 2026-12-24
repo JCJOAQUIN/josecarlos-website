@@ -12,7 +12,7 @@ export const RESUME_HERO_CONTENT: ResumeHeroContent = {
   eyebrow: 'Currículum y Credenciales · Project NOVA',
   name: 'José Carlos Joaquín Vázquez',
   roleTitle: 'Full Stack & Backend Software Engineer (.NET · SQL Server · Python ETL · Angular)',
-  location: 'Veracruz, México · Disponible para modalidad remota',
+  location: 'Veracruz, México · Disponible para proyectos, consultoría técnica y oportunidades laborales.',
   summary:
     'Ingeniero en Sistemas Computacionales con más de 5 años de experiencia construyendo servicios backend, soluciones web, pipelines ETL y modernización de sistemas con enfoque metódico, documentación clara y orientación a resultados en producción.',
   highlights: [

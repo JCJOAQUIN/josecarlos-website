@@ -20,9 +20,9 @@ export class FooterComponent {
   readonly navLinks: FooterLink[] = [
     { label: 'Inicio', path: '/' },
     { label: 'Servicios', path: '/', fragment: 'servicios' },
-    { label: 'Portfolio', path: '/portfolio' },
-    { label: 'About', path: '/about' },
+    { label: 'Portafolio', path: '/portfolio' },
+    { label: 'Acerca de', path: '/about' },
     { label: 'Blog', path: '/blog' },
-    { label: 'Resume', path: '/resume' },
+    { label: 'Currículum', path: '/resume' },
   ];
 }

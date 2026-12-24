@@ -28,7 +28,7 @@ export const ABOUT_HERO_CONTENT: AboutHeroContent = {
       value: 'SQL Server (T-SQL, SPs, vistas, índices, optimización), MySQL, SQLite y flujos ETL con Python',
     },
   ],
-  location: 'Cosoleacaque, Veracruz, México · Remoto / Híbrido',
+  location: 'Cosoleacaque, Veracruz, México · Presencial / Remoto / Híbrido',
   availability: 'Disponibilidad inmediata',
 };
 
