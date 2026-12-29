@@ -1,0 +1,64 @@
+name: Deploy Project NOVA to HostGator
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch: # Permite lanzarlo manualmente desde la pestaña Actions
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: 1. Checkout repository
+        uses: actions/checkout@v4
+
+      - name: 2. Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+
+      - name: 3. Install dependencies
+        run: npm ci
+
+      - name: 4. Create production environment.ts
+        env:
+          WEB3FORMS_KEY: ${{ secrets.WEB3FORMS_ACCESS_KEY }}
+        run: |
+          mkdir -p src/environments
+          cat <<EOF > src/environments/environment.ts
+          export const environment = {
+              production: true,
+              web3FormsAccessKey: '${WEB3FORMS_KEY}',
+          };
+          EOF
+
+      - name: 5. Build Angular app
+        run: npm run build
+
+      - name: 6. Create .htaccess for Angular SPA routing
+        run: |
+          # Detecta automáticamente la subcarpeta browser/ dentro de dist/
+          BROWSER_DIR=$(find dist -type d -name "browser" | head -n 1)
+          cat <<'EOF' > "$BROWSER_DIR/.htaccess"
+          <IfModule mod_rewrite.c>
+            RewriteEngine On
+            RewriteBase /
+            RewriteCond %{REQUEST_FILENAME} -f [OR]
+            RewriteCond %{REQUEST_FILENAME} -d
+            RewriteRule ^ - [L]
+            RewriteRule ^ index.html [L]
+          </IfModule>
+          EOF
+          echo "BROWSER_DIR=$BROWSER_DIR" >> $GITHUB_ENV
+
+      - name: 7. Deploy to HostGator via FTP
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          local-dir: ./${{ env.BROWSER_DIR }}/
+          server-dir: ./
