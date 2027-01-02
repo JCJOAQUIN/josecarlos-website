@@ -61,4 +61,4 @@ jobs:
           username: ${{ secrets.FTP_USERNAME }}
           password: ${{ secrets.FTP_PASSWORD }}
           local-dir: ./${{ env.BROWSER_DIR }}/
-          server-dir: ./
+          server-dir: /jcjoaquin.com/
